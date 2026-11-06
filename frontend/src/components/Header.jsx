@@ -1,0 +1,73 @@
+import { useState } from 'react'
+import { Link, NavLink } from 'react-router-dom'
+import { useCart } from '../store/cartStore'
+import { useAuth } from '../store/authStore'
+
+const links = [
+  { to: '/', label: 'Home' },
+  { to: '/menu', label: 'Menu' },
+  { to: '/reservation', label: 'Reserve' },
+  { to: '/orders', label: 'Orders' },
+  { to: '/contact', label: 'Contact' },
+]
+
+export default function Header() {
+  const [open, setOpen] = useState(false)
+  const count = useCart((s) => s.items.reduce((a, i) => a + i.qty, 0))
+  const { user, logout } = useAuth()
+
+  const linkClass = ({ isActive }) =>
+    `text-sm transition-colors hover:text-gold ${isActive ? 'text-gold' : 'text-white/80'}`
+
+  const account = user ? (
+    <button onClick={logout} className="text-sm text-white/80 hover:text-gold">
+      Hi, {user.name} · Logout
+    </button>
+  ) : (
+    <Link to="/login" className="text-sm text-white/80 hover:text-gold">
+      Login
+    </Link>
+  )
+
+  return (
+    <header className="sticky top-0 z-30 border-b border-line bg-bg/95">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
+        <Link to="/" className="font-serif text-2xl tracking-[0.2em] text-gold">
+          AURELIA
+        </Link>
+
+        <nav className="hidden items-center gap-8 md:flex">
+          {links.map((l) => (
+            <NavLink key={l.to} to={l.to} end={l.to === '/'} className={linkClass}>
+              {l.label}
+            </NavLink>
+          ))}
+        </nav>
+
+        <div className="flex items-center gap-3">
+          <Link
+            to="/cart"
+            className="rounded-full border border-gold px-4 py-2 text-sm text-gold transition hover:bg-gold hover:text-black"
+          >
+            🛒 Cart ({count})
+          </Link>
+          <div className="hidden md:block">{account}</div>
+          <button className="text-2xl text-gold md:hidden" onClick={() => setOpen(!open)} aria-label="Toggle menu">
+            {open ? '✕' : '☰'}
+          </button>
+        </div>
+      </div>
+
+      {open && (
+        <nav className="flex flex-col gap-4 border-t border-line px-5 py-4 md:hidden">
+          {links.map((l) => (
+            <NavLink key={l.to} to={l.to} end={l.to === '/'} className={linkClass} onClick={() => setOpen(false)}>
+              {l.label}
+            </NavLink>
+          ))}
+          <div onClick={() => setOpen(false)}>{account}</div>
+        </nav>
+      )}
+    </header>
+  )
+}
