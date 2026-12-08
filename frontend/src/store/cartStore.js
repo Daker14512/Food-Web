@@ -1,12 +1,13 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
-import { PROMOS } from '../utils/money'
+import { api } from '../api/client'
 
+// Giỏ hàng vẫn lưu ở trình duyệt; giá cuối cùng do server tính khi đặt đơn
 export const useCart = create(
   persist(
     (set) => ({
       items: [],
-      promo: null,
+      promo: null, // { code, rate }
       add: (dish) =>
         set((s) => {
           const found = s.items.find((i) => i.id === dish.id)
@@ -22,15 +23,25 @@ export const useCart = create(
               ? s.items.filter((i) => i.id !== id)
               : s.items.map((i) => (i.id === id ? { ...i, qty } : i)),
         })),
-      applyPromo: (code) => {
-        const c = code.trim().toUpperCase()
-        if (!PROMOS[c]) return false
-        set({ promo: c })
-        return true
+      applyPromo: async (code) => {
+        const c = code.trim()
+        if (!c) return false
+        try {
+          const { data } = await api.get(`/promos/${encodeURIComponent(c)}`)
+          set({ promo: data })
+          return true
+        } catch {
+          return false
+        }
       },
       removePromo: () => set({ promo: null }),
       clear: () => set({ items: [], promo: null }),
     }),
-    { name: 'aurelia-cart' }
+    {
+      name: 'aurelia-cart',
+      version: 1,
+      // Bản cũ lưu promo dạng chuỗi
+      migrate: (s) => ({ ...s, promo: null }),
+    }
   )
 )

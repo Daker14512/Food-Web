@@ -1,25 +1,29 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { STEPS, useOrders } from '../store/orderStore'
 import OrderSummary from '../components/OrderSummary'
+import { errMsg } from '../api/client'
 
 export default function OrderTracking() {
   const { id } = useParams()
   const order = useOrders((s) => s.orders.find((o) => o.id === id))
-  const advance = useOrders((s) => s.advance)
   const status = order?.status
+  const [error, setError] = useState('')
 
-  // Giả lập trạng thái đơn. Khi có backend sẽ thay bằng Socket.IO
+  // Tải đơn từ server rồi hỏi lại mỗi 5 giây tới khi giao xong. Sau này thay bằng Socket.IO
   useEffect(() => {
-    if (status === undefined || status >= 3) return
-    const timer = setInterval(() => advance(id), 3500)
+    if (status >= 3) return
+    const fetchOne = useOrders.getState().fetchOne
+    const tick = () => fetchOne(id).then(() => setError(''), (e) => setError(errMsg(e)))
+    if (status === undefined) tick()
+    const timer = setInterval(tick, 5000)
     return () => clearInterval(timer)
-  }, [id, status, advance])
+  }, [id, status])
 
   if (!order) {
     return (
       <section className="px-5 py-28 text-center">
-        <p className="text-muted">Order not found.</p>
+        <p className="text-muted">{error || 'Loading order…'}</p>
         <Link to="/orders" className="mt-4 inline-block text-gold underline">Back to orders</Link>
       </section>
     )

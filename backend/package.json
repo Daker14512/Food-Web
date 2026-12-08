@@ -1,0 +1,21 @@
+{
+  "name": "aurelia-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "API cho nhà hàng Aurelia: menu, tài khoản, đơn hàng, đặt bàn",
+  "scripts": {
+    "dev": "node --disable-warning=ExperimentalWarning --watch src/server.js",
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "start:env": "node --disable-warning=ExperimentalWarning --env-file=.env src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3"
+  }
+}

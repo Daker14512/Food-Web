@@ -1,23 +1,33 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../store/authStore'
+import { errMsg } from '../api/client'
 import { inputCls, goldBtn } from '../utils/ui'
 
 export default function Login() {
   const navigate = useNavigate()
-  const login = useAuth((s) => s.login)
+  const { login, register } = useAuth()
+  const [busy, setBusy] = useState(false)
   const [reg, setReg] = useState(false)
   const [f, setF] = useState({ name: '', email: '', password: '' })
   const [err, setErr] = useState('')
   const set = (k) => (e) => setF({ ...f, [k]: e.target.value })
 
-  const submit = (e) => {
+  const submit = async (e) => {
     e.preventDefault()
     if (reg && !f.name.trim()) return setErr('Please enter your name')
     if (!/^\S+@\S+\.\S+$/.test(f.email)) return setErr('Enter a valid email')
     if (f.password.length < 6) return setErr('Password must be at least 6 characters')
-    login(f.email, f.name.trim())
-    navigate('/')
+    setBusy(true)
+    setErr('')
+    try {
+      if (reg) await register(f.name.trim(), f.email, f.password)
+      else await login(f.email, f.password)
+      navigate('/')
+    } catch (e) {
+      setErr(errMsg(e))
+      setBusy(false)
+    }
   }
 
   return (
@@ -38,7 +48,9 @@ export default function Login() {
           onChange={set('password')}
         />
         {err && <p className="text-sm text-red-400">{err}</p>}
-        <button className={`w-full ${goldBtn}`}>{reg ? 'Register' : 'Login'}</button>
+        <button disabled={busy} className={`w-full disabled:opacity-60 ${goldBtn}`}>
+          {busy ? 'Please wait…' : reg ? 'Register' : 'Login'}
+        </button>
         <p className="text-center text-sm text-muted">
           {reg ? 'Already have an account?' : 'New here?'}{' '}
           <button
@@ -51,9 +63,6 @@ export default function Login() {
           >
             {reg ? 'Login' : 'Create one'}
           </button>
-        </p>
-        <p className="text-center text-xs text-muted">
-          Demo only: any valid email works. Use admin@aurelia.vn for the admin role.
         </p>
       </form>
     </section>
