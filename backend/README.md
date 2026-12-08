@@ -24,5 +24,7 @@ Lần chạy đầu tạo `data/aurelia.db`, nạp 19 món, mã AURELIA10 và t�
 | PATCH | /api/orders/:id/status | admin | `{ status: 0..3 }` |
 | POST | /api/reservations | công khai | |
 | GET | /api/reservations | đăng nhập | của tôi; admin thêm `?all=1` |
+| PATCH | /api/reservations/:ref/status | admin | `{ status: 'confirmed' \| 'cancelled' }` |
+| GET | /api/admin/stats | admin | `?days=1..365` (mặc định 30): tổng quan, doanh thu theo ngày, món bán chạy |
 
-Lỗi trả về `{ error, fields? }`. Trạng thái đơn tự tăng mỗi `ORDER_ADVANCE_MS` (demo, mặc định 15 giây; 0 để tắt).
+Lỗi trả về `{ error, fields? }`. Trạng thái đơn tự tăng mỗi `ORDER_ADVANCE_MS` (demo, mặc định 15 giây; 0 để tắt). Khi admin tự cập nhật trạng thái ở /admin/orders nên đặt `ORDER_ADVANCE_MS=0`.
