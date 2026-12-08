@@ -22,9 +22,21 @@ export const useOrders = create(
         return data
       },
 
+      // Thêm hoặc thay đơn trong danh sách (dùng cho cả API và Socket.IO)
+      upsert: (order) =>
+        set((s) => {
+          const i = s.orders.findIndex((o) => o.id === order.id)
+          if (i < 0) return { orders: [order, ...s.orders] }
+          // Bỏ qua bản cũ hơn bản đang có (sự kiện tới trễ)
+          if (s.orders[i].updatedAt > order.updatedAt) return s
+          const orders = s.orders.slice()
+          orders[i] = order
+          return { orders }
+        }),
+
       fetchOne: async (id) => {
         const { data } = await api.get(`/orders/${encodeURIComponent(id)}`)
-        set((s) => ({ orders: [data, ...s.orders.filter((o) => o.id !== id)] }))
+        get().upsert(data)
         return data
       },
 

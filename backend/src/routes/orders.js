@@ -3,6 +3,7 @@ import { optionalAuth, requireAuth, requireAdmin } from '../auth.js'
 import { config } from '../config.js'
 import { findPromo } from './promos.js'
 import { HttpError, PHONE_RE, round2, shortId, str } from '../util.js'
+import { bus } from '../events.js'
 
 export const STEPS = ['Order received', 'Preparing your dishes', 'Out for delivery', 'Delivered']
 
@@ -16,6 +17,20 @@ const toOrder = (o) => ({
   createdAt: o.created_at,
   updatedAt: o.updated_at,
 })
+
+export function getOrder(db, id) {
+  const o = db.prepare('SELECT * FROM orders WHERE id = ?').get(id)
+  return o ? toOrder(o) : null
+}
+
+// Mọi thay đổi trạng thái đơn đi qua đây để Socket.IO báo cho khách và admin.
+// Trang admin (thread khác) cũng nên gọi hàm này hoặc PATCH /api/orders/:id/status
+export function setOrderStatus(db, id, status) {
+  const info = db.prepare('UPDATE orders SET status = ?, updated_at = ? WHERE id = ? AND status != ?').run(status, Date.now(), id, status)
+  const order = getOrder(db, id)
+  if (order && info.changes) bus.emit('order:updated', order)
+  return order
+}
 
 const r = Router()
 
@@ -83,7 +98,9 @@ r.post('/', optionalAuth, (req, res) => {
     totals.sub, totals.disc, totals.service, totals.total, totals.count,
     customer.name, customer.phone, customer.address, customer.note, customer.pay, now, now
   )
-  res.status(201).json(toOrder(db.prepare('SELECT * FROM orders WHERE id = ?').get(id)))
+  const order = getOrder(db, id)
+  bus.emit('order:created', order)
+  res.status(201).json(order)
 })
 
 // Đơn của tôi. Admin thêm ?all=1 để xem mọi đơn
@@ -107,18 +124,20 @@ r.patch('/:id/status', requireAdmin, (req, res) => {
   const db = req.app.locals.db
   const status = Number(req.body?.status)
   if (!Number.isInteger(status) || status < 0 || status > 3) throw new HttpError(400, 'Status must be 0 to 3')
-  const info = db.prepare('UPDATE orders SET status = ?, updated_at = ? WHERE id = ?').run(status, Date.now(), req.params.id)
-  if (!info.changes) throw new HttpError(404, 'Order not found')
-  res.json(toOrder(db.prepare('SELECT * FROM orders WHERE id = ?').get(req.params.id)))
+  const order = setOrderStatus(db, req.params.id.toUpperCase(), status)
+  if (!order) throw new HttpError(404, 'Order not found')
+  res.json(order)
 })
 
-// Demo: tự đẩy trạng thái đơn lên 1 bước sau mỗi `ms`. Sau này thay bằng bếp/admin cập nhật + Socket.IO
+// Demo: tự đẩy trạng thái đơn lên 1 bước sau mỗi `ms` (đặt ORDER_ADVANCE_MS=0 để tắt khi admin tự cập nhật).
+// Đi qua setOrderStatus nên khách thấy ngay qua Socket.IO
 export function startOrderTicker(db, ms) {
   if (!ms) return () => {}
-  const stmt = db.prepare(
-    'UPDATE orders SET status = status + 1, updated_at = @now WHERE status < 3 AND updated_at <= @now - @ms'
-  )
-  const t = setInterval(() => stmt.run({ now: Date.now(), ms }), Math.min(ms, 5000))
+  const due = db.prepare('SELECT id, status FROM orders WHERE status < 3 AND updated_at <= ?')
+  const tick = () => {
+    for (const o of due.all(Date.now() - ms)) setOrderStatus(db, o.id, o.status + 1)
+  }
+  const t = setInterval(tick, Math.min(ms, 1000))
   t.unref()
   return () => clearInterval(t)
 }
