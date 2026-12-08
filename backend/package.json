@@ -5,15 +5,16 @@
   "type": "module",
   "description": "API cho nhà hàng Aurelia: menu, tài khoản, đơn hàng, đặt bàn",
   "scripts": {
-    "dev": "node --watch src/server.js",
-    "start": "node src/server.js",
-    "start:env": "node --env-file=.env src/server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch src/server.js",
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "start:env": "node --disable-warning=ExperimentalWarning --env-file=.env src/server.js",
     "test": "node --test"
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=22.13"
+  },
   "dependencies": {
     "bcryptjs": "^3.0.3",
-    "better-sqlite3": "^13.2.0",
     "express": "^5.3.0",
     "jsonwebtoken": "^9.0.3"
   }
