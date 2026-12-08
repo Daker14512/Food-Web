@@ -26,3 +26,17 @@ Lần chạy đầu tạo `data/aurelia.db`, nạp 19 món, mã AURELIA10 và t�
 | GET | /api/reservations | đăng nhập | của tôi; admin thêm `?all=1` |
 
 Lỗi trả về `{ error, fields? }`. Trạng thái đơn tự tăng mỗi `ORDER_ADVANCE_MS` (demo, mặc định 15 giây; 0 để tắt).
+
+## Realtime (Socket.IO)
+
+Socket.IO chạy chung cổng 5000 (đường dẫn `/socket.io`, Vite proxy cả websocket).
+
+| Sự kiện | Chiều | Ghi chú |
+|---|---|---|
+| `order:watch` (id, ack) | client → server | vào phòng của đơn; ack `{ order }` hoặc `{ error }`. Ai có mã đơn đều theo dõi được |
+| `order:unwatch` (id) | client → server | rời phòng |
+| `order:update` (order) | server → client | gửi cho người theo dõi đơn đó và admin |
+| `order:new` (order) | server → admin | đơn mới. Admin gửi JWT ở `auth: { token }` khi kết nối |
+
+Mọi thay đổi trạng thái phải đi qua `setOrderStatus(db, id, status)` trong `src/routes/orders.js`
+(hoặc `PATCH /api/orders/:id/status`) để sự kiện được phát. Đặt `ORDER_ADVANCE_MS=0` để tắt tự tăng khi admin tự cập nhật.

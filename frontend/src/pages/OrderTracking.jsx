@@ -3,22 +3,38 @@ import { Link, useParams } from 'react-router-dom'
 import { STEPS, useOrders } from '../store/orderStore'
 import OrderSummary from '../components/OrderSummary'
 import { errMsg } from '../api/client'
+import { watchOrder } from '../api/socket'
 
 export default function OrderTracking() {
   const { id } = useParams()
   const order = useOrders((s) => s.orders.find((o) => o.id === id))
   const status = order?.status
+  const done = status >= 3
   const [error, setError] = useState('')
+  const [live, setLive] = useState(false)
 
-  // Tải đơn từ server rồi hỏi lại mỗi 5 giây tới khi giao xong. Sau này thay bằng Socket.IO
+  // Tải đơn qua API một lần (để hiện nhanh và báo lỗi rõ), rồi nhận trạng thái mới qua Socket.IO
   useEffect(() => {
-    if (status >= 3) return
-    const fetchOne = useOrders.getState().fetchOne
-    const tick = () => fetchOne(id).then(() => setError(''), (e) => setError(errMsg(e)))
-    if (status === undefined) tick()
-    const timer = setInterval(tick, 5000)
-    return () => clearInterval(timer)
-  }, [id, status])
+    const { fetchOne } = useOrders.getState()
+    fetchOne(id).then(() => setError(''), (e) => setError(errMsg(e)))
+  }, [id])
+
+  useEffect(() => {
+    if (done) return
+    const { upsert } = useOrders.getState()
+    const stop = watchOrder(id, {
+      onOrder: (o) => {
+        upsert(o)
+        setError('')
+      },
+      onError: setError,
+      onConnection: setLive,
+    })
+    return () => {
+      stop()
+      setLive(false)
+    }
+  }, [id, done])
 
   if (!order) {
     return (
@@ -38,6 +54,12 @@ export default function OrderTracking() {
           <p className="mt-1 text-sm text-muted">
             {order.totals.count} item{order.totals.count > 1 ? 's' : ''} · {order.customer.address}
           </p>
+          {!done && (
+            <p className="mt-3 inline-flex items-center gap-2 text-xs text-muted" aria-live="polite">
+              <span className={`h-2 w-2 rounded-full ${live ? 'animate-pulse bg-gold' : 'bg-line'}`} />
+              {live ? 'Live updates on' : 'Reconnecting…'}
+            </p>
+          )}
         </div>
 
         <ul className="my-8 space-y-1">
