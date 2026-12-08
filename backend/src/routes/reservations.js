@@ -1,5 +1,5 @@
 import { Router } from 'express'
-import { optionalAuth, requireAuth } from '../auth.js'
+import { optionalAuth, requireAdmin, requireAuth } from '../auth.js'
 import { HttpError, PHONE_RE, shortId, str, todayVN } from '../util.js'
 
 // Khớp với danh sách giờ trên trang Reservation
@@ -43,9 +43,19 @@ r.get('/', requireAuth, (req, res) => {
   const db = req.app.locals.db
   const rows =
     req.user.role === 'admin' && req.query.all
-      ? db.prepare('SELECT * FROM reservations ORDER BY date, time LIMIT 500').all()
+      ? db.prepare('SELECT * FROM reservations ORDER BY date DESC, time LIMIT 500').all()
       : db.prepare('SELECT * FROM reservations WHERE user_id = ? ORDER BY date DESC').all(req.user.id)
   res.json(rows.map(toRes))
+})
+
+// Admin huỷ hoặc xác nhận lại một đặt bàn
+r.patch('/:ref/status', requireAdmin, (req, res) => {
+  const db = req.app.locals.db
+  const status = req.body?.status
+  if (status !== 'confirmed' && status !== 'cancelled') throw new HttpError(400, 'Status must be confirmed or cancelled')
+  const info = db.prepare('UPDATE reservations SET status = ? WHERE id = ?').run(status, req.params.ref)
+  if (!info.changes) throw new HttpError(404, 'Reservation not found')
+  res.json(toRes(db.prepare('SELECT * FROM reservations WHERE id = ?').get(req.params.ref)))
 })
 
 export default r

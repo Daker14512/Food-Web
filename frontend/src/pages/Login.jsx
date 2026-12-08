@@ -1,11 +1,12 @@
 import { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useLocation, useNavigate } from 'react-router-dom'
 import { useAuth } from '../store/authStore'
 import { errMsg } from '../api/client'
 import { inputCls, goldBtn } from '../utils/ui'
 
 export default function Login() {
   const navigate = useNavigate()
+  const from = useLocation().state?.from
   const { login, register } = useAuth()
   const [busy, setBusy] = useState(false)
   const [reg, setReg] = useState(false)
@@ -21,9 +22,9 @@ export default function Login() {
     setBusy(true)
     setErr('')
     try {
-      if (reg) await register(f.name.trim(), f.email, f.password)
-      else await login(f.email, f.password)
-      navigate('/')
+      const u = reg ? await register(f.name.trim(), f.email, f.password) : await login(f.email, f.password)
+      // Quay lại trang đang xem trước khi bị chuyển sang đăng nhập; admin mặc định vào /admin
+      navigate(from || (u.role === 'admin' ? '/admin' : '/'), { replace: true })
     } catch (e) {
       setErr(errMsg(e))
       setBusy(false)

@@ -1,4 +1,6 @@
-export const fm = (n) => '$' + (Number.isInteger(n) ? n : n.toFixed(2))
+// $1,234 hoặc $1,234.50 (có dấu phân cách hàng nghìn)
+export const fm = (n) =>
+  '$' + n.toLocaleString('en-US', { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 })
 
 const r = (x) => Math.round(x * 100) / 100
 

@@ -79,3 +79,31 @@ test('promo lookup', async () => {
   assert.deepEqual((await call('GET', '/promos/aurelia10')).body, { code: 'AURELIA10', rate: 0.1 })
   assert.equal((await call('GET', '/promos/NOPE')).status, 404)
 })
+
+test('admin: stats and reservation status', async () => {
+  const user = await call('POST', '/auth/login', { email: 'an@x.vn', password: 'secret1' })
+  assert.equal((await call('GET', '/admin/stats')).status, 401)
+  assert.equal((await call('GET', '/admin/stats', null, user.body.token)).status, 403)
+
+  const { body: { token } } = await call('POST', '/auth/login', { email: 'admin@aurelia.vn', password: 'admin123' })
+  const s = await call('GET', '/admin/stats?days=7', null, token)
+  assert.equal(s.status, 200)
+  assert.equal(s.body.daily.length, 7)
+  assert.equal(s.body.daily.at(-1).date, todayVN())
+  // Một đơn 236.25 từ test trước (2x Wagyu, mã AURELIA10)
+  assert.equal(s.body.summary.orders, 1)
+  assert.equal(s.body.summary.revenue, 236.25)
+  assert.equal(s.body.summary.todayRevenue, 236.25)
+  assert.equal(s.body.topDishes[0].name, 'Wagyu A5 Steak')
+  assert.equal(s.body.topDishes[0].qty, 2)
+  assert.equal(s.body.summary.reservationsToday, 1)
+  assert.equal(s.body.summary.guestsToday, 4)
+
+  const all = await call('GET', '/reservations?all=1', null, token)
+  const ref = all.body[0].ref
+  assert.equal((await call('PATCH', `/reservations/${ref}/status`, { status: 'cancelled' }, user.body.token)).status, 403)
+  assert.equal((await call('PATCH', `/reservations/${ref}/status`, { status: 'nope' }, token)).status, 400)
+  const c = await call('PATCH', `/reservations/${ref}/status`, { status: 'cancelled' }, token)
+  assert.equal(c.body.status, 'cancelled')
+  assert.equal((await call('GET', '/admin/stats', null, token)).body.summary.reservationsToday, 0)
+})

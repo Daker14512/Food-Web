@@ -4,6 +4,7 @@ import auth from './routes/auth.js'
 import orders from './routes/orders.js'
 import reservations from './routes/reservations.js'
 import promos from './routes/promos.js'
+import admin from './routes/admin.js'
 
 export function createApp(db) {
   const app = express()
@@ -16,6 +17,7 @@ export function createApp(db) {
   app.use('/api/orders', orders)
   app.use('/api/reservations', reservations)
   app.use('/api/promos', promos)
+  app.use('/api/admin', admin)
 
   app.use('/api', (_req, res) => res.status(404).json({ error: 'Not found' }))
 
