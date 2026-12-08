@@ -1,6 +1,6 @@
 # Aurelia API
 
-Express 5 + SQLite (better-sqlite3). Chạy ở cổng 5000; Vite dev server proxy `/api` sang đây.
+Express 5 + SQLite có sẵn trong Node (`node:sqlite`), nên `npm install` không cần build gì. **Cần Node 22.13 trở lên** (khuyên dùng Node 24 LTS). Chạy ở cổng 5000; Vite dev server proxy `/api` sang đây.
 
 ```bash
 cd backend

@@ -1,15 +1,15 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import Database from 'better-sqlite3'
+// SQLite có sẵn trong Node (>= 22.13), không cần build module native như better-sqlite3
+import { DatabaseSync } from 'node:sqlite'
 import bcrypt from 'bcryptjs'
 import { config } from './config.js'
 import { seedDishes, seedPromos } from './seed.js'
 
 export function openDb(file = config.dbFile) {
   if (file !== ':memory:') fs.mkdirSync(path.dirname(file), { recursive: true })
-  const db = new Database(file)
-  db.pragma('journal_mode = WAL')
-  db.pragma('foreign_keys = ON')
+  const db = new DatabaseSync(file)
+  db.exec('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON;')
 
   db.exec(`
     CREATE TABLE IF NOT EXISTS users (
@@ -81,7 +81,9 @@ function seed(db) {
       `INSERT INTO dishes (id, category, emoji, name, description, price, signature, sort)
        VALUES (@id, @category, @emoji, @name, @desc, @price, @signature, @id)`
     )
-    db.transaction(() => seedDishes.forEach((d) => ins.run({ ...d, signature: d.signature ? 1 : 0 })))()
+    db.exec('BEGIN')
+    seedDishes.forEach((d) => ins.run({ ...d, signature: d.signature ? 1 : 0 }))
+    db.exec('COMMIT')
   }
   if (!db.prepare('SELECT 1 FROM promos LIMIT 1').get()) {
     const ins = db.prepare('INSERT INTO promos (code, rate) VALUES (?, ?)')
