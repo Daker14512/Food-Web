@@ -1,7 +1,8 @@
+// Dữ liệu mẫu, chép từ frontend/src/data/dishes.js (giá tính bằng USD)
 const d = (id, category, emoji, name, desc, price, signature = false) =>
   ({ id, category, emoji, name, desc, price, signature })
 
-export const dishes = [
+export const seedDishes = [
   d(0, 'Starters', '🦪', 'Baked Oysters Parmesan', 'Fresh oysters baked with garlic butter and parmesan', 18),
   d(1, 'Starters', '🥗', 'Smoked Salmon Salad', 'Micro greens, passion fruit dressing', 15),
   d(2, 'Starters', '🍤', 'Tiger Prawn Tempura', 'Crisp, served with wasabi mayo', 16),
@@ -22,3 +23,5 @@ export const dishes = [
   d(17, 'Drinks', '🍵', 'Japanese Matcha', 'Hand-whisked Uji matcha', 8),
   d(18, 'Drinks', '🍹', 'Tropical Mocktail', 'Passion fruit, mango, mint', 8),
 ]
+
+export const seedPromos = [['AURELIA10', 0.1]]

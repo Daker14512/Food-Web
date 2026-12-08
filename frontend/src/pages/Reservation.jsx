@@ -1,8 +1,10 @@
 import { useState } from 'react'
 import { inputCls, goldBtn } from '../utils/ui'
+import { api, errMsg, errFields } from '../api/client'
 
 const times = ['6:00 PM', '6:30 PM', '7:00 PM', '7:30 PM', '8:00 PM', '8:30 PM', '9:00 PM']
-const today = () => new Date().toISOString().slice(0, 10)
+// Ngày hôm nay theo giờ máy (toISOString dùng UTC nên sáng sớm ở VN sẽ lệch 1 ngày)
+const today = () => new Date().toLocaleDateString('en-CA')
 
 function Err({ msg }) {
   return msg ? <p className="mt-1 text-xs text-red-400">{msg}</p> : null
@@ -12,9 +14,10 @@ export default function Reservation() {
   const [f, setF] = useState({ name: '', phone: '', date: '', time: times[0], guests: '2' })
   const [err, setErr] = useState({})
   const [done, setDone] = useState(null)
+  const [busy, setBusy] = useState(false)
   const set = (k) => (e) => setF({ ...f, [k]: e.target.value })
 
-  const submit = (e) => {
+  const submit = async (e) => {
     e.preventDefault()
     const er = {}
     if (!f.name.trim()) er.name = 'Please enter your name'
@@ -22,7 +25,14 @@ export default function Reservation() {
     if (!f.date || f.date < today()) er.date = 'Choose a date from today onward'
     setErr(er)
     if (Object.keys(er).length) return
-    setDone({ ...f, ref: 'RS-' + Math.floor(1000 + Math.random() * 9000) })
+    setBusy(true)
+    try {
+      const { data } = await api.post('/reservations', { ...f, guests: Number(f.guests) })
+      setDone(data)
+    } catch (e) {
+      setErr({ ...errFields(e), form: errMsg(e) })
+    }
+    setBusy(false)
   }
 
   if (done) {
@@ -90,7 +100,10 @@ export default function Reservation() {
             ))}
           </select>
         </div>
-        <button className={`w-full ${goldBtn}`}>Confirm reservation</button>
+        <Err msg={err.form} />
+        <button disabled={busy} className={`w-full disabled:opacity-60 ${goldBtn}`}>
+          {busy ? 'Reserving…' : 'Confirm reservation'}
+        </button>
       </form>
     </section>
   )

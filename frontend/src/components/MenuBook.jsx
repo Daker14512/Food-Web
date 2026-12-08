@@ -1,10 +1,8 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { dishes } from '../data/dishes'
 import { useCart } from '../store/cartStore'
+import { useMenu } from '../store/menuStore'
 
 const TOTAL = 4 // số tờ giấy
-const by = (c) => dishes.filter((d) => d.category === c)
-const mains = by('Mains')
 
 function Rule() {
   return (
@@ -93,6 +91,9 @@ function Face({ back, cover, children }) {
 
 export default function MenuBook({ n, onChange, highlight }) {
   const add = useCart((s) => s.add)
+  const dishes = useMenu((s) => s.dishes)
+  const by = (c) => dishes.filter((d) => d.category === c)
+  const mains = by('Mains')
   const wrap = useRef(null)
   const [w, setW] = useState(950)
   const [moving, setMoving] = useState({})

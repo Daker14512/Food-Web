@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import Reveal from '../components/Reveal'
-import { dishes } from '../data/dishes'
+import { useMenu } from '../store/menuStore'
 import { useCart } from '../store/cartStore'
 
 const floats = [
@@ -26,6 +26,7 @@ const fadeUp = (delay) => ({
 
 export default function Home() {
   const add = useCart((s) => s.add)
+  const dishes = useMenu((s) => s.dishes)
   const signature = dishes.filter((d) => d.signature)
 
   return (
