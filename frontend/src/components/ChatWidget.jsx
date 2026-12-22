@@ -86,7 +86,7 @@ function Bubble({ m, last, onQuick, busy }) {
         {last && m.quick?.length > 0 && (
           <div className="mt-3 flex flex-wrap gap-2">
             {m.quick.map((q) => (
-              <button key={q} onClick={() => onQuick(q)} className="rounded-full border border-line px-3 py-1.5 text-xs text-white/85 transition hover:border-gold hover:text-gold">
+              <button key={q} onClick={() => onQuick(q)} className="rounded-full border border-line px-3 py-1.5 text-xs text-ink/85 transition hover:border-gold hover:text-gold">
                 {q}
               </button>
             ))}
@@ -138,7 +138,7 @@ export default function ChatWidget({ useStore = useChat, title = 'Aurelia assist
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 16, scale: 0.98 }}
             transition={{ duration: 0.22, ease: [0.2, 0.8, 0.2, 1] }}
-            className="fixed inset-x-3 bottom-24 top-20 z-40 flex origin-bottom-right flex-col overflow-hidden rounded-2xl border border-line bg-bg2 shadow-[0_24px_80px_rgba(0,0,0,.7)] sm:left-auto sm:right-6 sm:top-auto sm:h-[min(620px,calc(100vh-190px))] sm:w-[390px]"
+            className="fixed inset-x-3 bottom-24 top-20 z-40 flex origin-bottom-right flex-col overflow-hidden rounded-2xl border border-line bg-bg2 shadow-[0_24px_80px_rgb(var(--shade)/calc(.7*var(--shade-k)))] sm:left-auto sm:right-6 sm:top-auto sm:h-[min(620px,calc(100vh-190px))] sm:w-[390px]"
           >
             <header className="flex items-center justify-between border-b border-line px-5 py-4">
               <h2 className="font-serif text-lg text-gold">{title}</h2>
@@ -179,7 +179,7 @@ export default function ChatWidget({ useStore = useChat, title = 'Aurelia assist
         onClick={toggle}
         aria-expanded={open}
         aria-label={open ? 'Close assistant' : badge ? `Open assistant, ${badge} dishes need attention` : 'Open assistant'}
-        className="fixed bottom-6 right-6 z-40 grid h-14 w-14 place-items-center rounded-full bg-gradient-to-br from-gold to-[#a67c34] text-[#1a1208] shadow-[0_10px_30px_rgba(0,0,0,.5)] transition hover:scale-105"
+        className="fixed bottom-6 right-6 z-40 grid h-14 w-14 place-items-center rounded-full bg-gradient-to-br from-gold to-[#a67c34] text-[#1a1208] shadow-[0_10px_30px_rgb(var(--shade)/calc(.5*var(--shade-k)))] transition hover:scale-105"
       >
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
           {open ? <path d="M6 6l12 12M18 6 6 18" /> : <path d="M4 5h16v11H10l-5 4v-4H4zM8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01" />}

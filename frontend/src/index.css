@@ -4,19 +4,63 @@
   --color-bg: #0d0b09;
   --color-bg2: #17130f;
   --color-card: #1d1812;
+  --color-ink: #ffffff;
+  --color-body: #f4ece0;
   --color-gold: #d4af6a;
   --color-gold-light: #f3dfa8;
   --color-line: #3a3024;
   --color-muted: #a89c8a;
+  --color-glow: #33251450;
+  /* Nền vàng (nút, nhãn) giữ nguyên ở cả hai chế độ; chỉ chữ và viền vàng đậm lên khi nền sáng */
+  --background-color-gold: #d4af6a;
   --font-serif: 'Playfair Display', Georgia, serif;
   --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --shade: 0 0 0;
+  --shade-k: 1;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --color-bg: #faf5ec;
+  --color-bg2: #f2eadb;
+  --color-card: #fffdf8;
+  --color-ink: #2a2118;
+  --color-body: #2a2118;
+  --color-gold: #80591a;
+  --color-gold-light: #ab7a28;
+  --color-line: #dccfb6;
+  --color-muted: #6b5f4f;
+  --color-glow: #e6c98a66;
+  /* Chữ báo lỗi / cảnh báo: bản nhạt chỉ đọc được trên nền tối */
+  --color-red-200: #7f1d1d;
+  --color-red-300: #b3261e;
+  --color-red-400: #b3261e;
+  --color-amber-300: #8a5a00;
+  --shade: 92 64 24;
+  --shade-k: 0.4;
+}
+
+/* Mảng luôn tối dù trang đang sáng: bìa da của menu sách, khối chữ đè lên ảnh. Giá trị khớp với @theme */
+[data-theme='dark']:not(:root) {
+  color-scheme: dark;
+  --color-bg: #0d0b09;
+  --color-ink: #ffffff;
+  --color-gold: #d4af6a;
+  --color-gold-light: #f3dfa8;
+  --color-line: #3a3024;
+  --color-muted: #a89c8a;
+  color: #f4ece0;
 }
 
 html { scroll-behavior: smooth; }
 
 body {
   background: var(--color-bg);
-  color: #f4ece0;
+  color: var(--color-body);
   font-family: var(--font-sans);
   font-weight: 300;
 }

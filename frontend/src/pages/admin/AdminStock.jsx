@@ -18,7 +18,7 @@ function Field({ label, error, children }) {
   return (
     <label className="block text-xs text-muted">
       {label}
-      <span className="mt-1 block text-sm text-white">{children}</span>
+      <span className="mt-1 block text-sm text-ink">{children}</span>
       {error && <span className="mt-1 block text-red-400">{error}</span>}
     </label>
   )
@@ -186,7 +186,7 @@ function RecipeForm({ dish, onDone }) {
       <div className="mt-4 flex flex-wrap gap-2">
         <button disabled={busy} className={gold}>{busy ? 'Saving…' : 'Save recipe'}</button>
         <button type="button" onClick={() => setRows([...rows, { ingredient: '', qty: '' }])} className="rounded-full border border-line px-5 py-2 text-sm hover:border-gold">+ Ingredient</button>
-        <button type="button" onClick={onDone} className="px-3 py-2 text-sm text-muted hover:text-white">Cancel</button>
+        <button type="button" onClick={onDone} className="px-3 py-2 text-sm text-muted hover:text-ink">Cancel</button>
       </div>
     </form>
   )

@@ -5,9 +5,9 @@ import { fm } from '../../utils/money'
 import { chip, fmtDate } from './shared'
 
 const RANGES = [7, 30, 90]
-const GOLD = '#d4af6a'
-const GRID = '#3a3024'
-const MUTED = '#a89c8a'
+const GOLD = 'var(--color-gold)'
+const GRID = 'var(--color-line)'
+const MUTED = 'var(--color-muted)'
 const STATUS = ['Received', 'Preparing', 'Out for delivery', 'Delivered']
 const axis = { stroke: MUTED, fontSize: 11, tickLine: false, axisLine: false }
 
@@ -18,7 +18,7 @@ function Tile({ label, value, sub }) {
   return (
     <div className="rounded-2xl border border-line bg-card p-5">
       <p className="text-xs uppercase tracking-wider text-muted">{label}</p>
-      <p className="mt-2 font-serif text-3xl text-white">{value}</p>
+      <p className="mt-2 font-serif text-3xl text-ink">{value}</p>
       {sub && <p className="mt-1 text-xs text-muted">{sub}</p>}
     </div>
   )
@@ -45,7 +45,7 @@ function DayTip({ active, payload }) {
   return (
     <div className="rounded-xl border border-line bg-bg2 px-3 py-2 text-xs">
       <p className="text-muted">{fmtDate(d.date)}</p>
-      <p className="text-white">{fm(d.revenue)} revenue</p>
+      <p className="text-ink">{fm(d.revenue)} revenue</p>
       <p className="text-muted">{d.orders} orders</p>
     </div>
   )
@@ -56,7 +56,7 @@ function DishTip({ active, payload }) {
   const d = payload[0].payload
   return (
     <div className="rounded-xl border border-line bg-bg2 px-3 py-2 text-xs">
-      <p className="text-white">
+      <p className="text-ink">
         {d.emoji} {d.name}
       </p>
       <p className="text-muted">
@@ -164,7 +164,7 @@ export default function Dashboard() {
                   strokeWidth={2}
                   fill={GOLD}
                   fillOpacity={0.1}
-                  activeDot={{ r: 5, fill: GOLD, stroke: '#1d1812', strokeWidth: 2 }}
+                  activeDot={{ r: 5, fill: GOLD, stroke: 'var(--color-card)', strokeWidth: 2 }}
                   isAnimationActive={false}
                 />
               </AreaChart>
@@ -182,8 +182,8 @@ export default function Dashboard() {
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={data.topDishes} layout="vertical" margin={{ top: 0, right: 72, left: 0, bottom: 0 }}>
                   <XAxis type="number" hide />
-                  <YAxis type="category" dataKey="name" width={150} {...axis} fontSize={12} stroke="#f4ece0" />
-                  <Tooltip content={<DishTip />} cursor={{ fill: 'rgba(255,255,255,.04)' }} />
+                  <YAxis type="category" dataKey="name" width={150} {...axis} fontSize={12} stroke="var(--color-body)" />
+                  <Tooltip content={<DishTip />} cursor={{ fill: 'color-mix(in srgb, var(--color-ink) 4%, transparent)' }} />
                   <Bar dataKey="revenue" fill={GOLD} barSize={16} radius={[0, 4, 4, 0]} isAnimationActive={false}>
                     <LabelList dataKey="revenue" position="right" formatter={fm} fill={MUTED} fontSize={11} />
                   </Bar>

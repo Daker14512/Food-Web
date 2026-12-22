@@ -62,7 +62,7 @@ export default function AdminMessages() {
               <span className="rounded-full border border-line px-2 py-0.5 text-xs text-muted">{m.topic}</span>
               <span className="ml-auto text-xs text-muted">{fmtTime(m.createdAt)}</span>
             </div>
-            <p className="mt-3 whitespace-pre-line text-sm leading-6 text-white/85">{m.message}</p>
+            <p className="mt-3 whitespace-pre-line text-sm leading-6 text-ink/85">{m.message}</p>
             <div className="mt-3 flex gap-2">
               <a
                 href={`mailto:${m.email}?subject=${encodeURIComponent(`Re: ${m.topic}`)}`}

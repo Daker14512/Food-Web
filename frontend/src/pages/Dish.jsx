@@ -60,7 +60,7 @@ function Reviews({ dishId }) {
                 <span className="text-gold" aria-label={`${x.rating} stars`}>{'★'.repeat(x.rating)}</span>
                 <span className="text-xs text-muted">{new Date(x.createdAt).toLocaleDateString()}</span>
               </p>
-              {x.comment && <p className="mt-2 text-sm leading-6 text-white/80">{x.comment}</p>}
+              {x.comment && <p className="mt-2 text-sm leading-6 text-ink/80">{x.comment}</p>}
             </li>
           ))}
         </ul>
@@ -130,7 +130,7 @@ export default function Dish() {
             <Stars value={dish.rating} count={dish.reviews} />
             {dish.signature && <span className="text-sm text-gold">Signature dish</span>}
           </p>
-          <p className="mt-5 max-w-md leading-8 text-white/80">{dish.desc}</p>
+          <p className="mt-5 max-w-md leading-8 text-ink/80">{dish.desc}</p>
           {dish.soldOut ? (
             <p className="mt-8 w-fit rounded-xl border border-line px-5 py-3 text-muted">This dish is sold out for now. Please check back later.</p>
           ) : (

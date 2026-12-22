@@ -53,7 +53,7 @@ export default function AdminLayout() {
 
   const tabCls = ({ isActive }) =>
     `rounded-full px-4 py-2 text-sm transition ${
-      isActive ? 'bg-gold text-[#1a1208]' : 'border border-line text-white/80 hover:border-gold hover:text-gold'
+      isActive ? 'bg-gold text-[#1a1208]' : 'border border-line text-ink/80 hover:border-gold hover:text-gold'
     }`
 
   return (
