@@ -19,3 +19,10 @@ export const timeMinutes = (t) => {
 
 export const fmtDate = (d) =>
   new Date(`${d}T00:00:00`).toLocaleDateString('en-GB', { weekday: 'short', day: '2-digit', month: 'short' })
+
+// 5000 g -> "5 kg". Kho lưu theo g, ml hoặc cái (pcs)
+export const fmtQty = (n, unit) => {
+  const f = (x) => x.toLocaleString('en-US', { maximumFractionDigits: 3 })
+  if (unit === 'pcs' || n < 1000) return `${f(n)} ${unit}`
+  return `${f(n / 1000)} ${unit === 'g' ? 'kg' : 'l'}`
+}

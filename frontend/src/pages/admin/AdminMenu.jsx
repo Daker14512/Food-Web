@@ -156,6 +156,7 @@ export default function AdminMenu() {
               <div className="min-w-0 flex-1">
                 <p>
                   {d.name} {d.signature && <span className="ml-1 text-xs text-gold">★ signature</span>}
+                  {d.soldOut && <span className="ml-2 text-xs text-red-300">Sold out</span>}
                 </p>
                 <p className="truncate text-xs text-muted">
                   {d.category} · {d.desc}

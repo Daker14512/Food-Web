@@ -42,6 +42,13 @@ Schema ở `src/models.js`. Có `../frontend/dist` (sau `npm run build`) thì se
 | GET, POST | /api/admin/menu | admin | xem tất cả món / thêm món |
 | PATCH, DELETE | /api/admin/menu/:id | admin | sửa món / ẩn món (không xoá hẳn) |
 | POST | /api/admin/uploads | admin | gửi thẳng nội dung ảnh (JPG, PNG, WebP, tối đa 5 MB), trả `{ url }` |
+| GET | /api/admin/stock | admin | `{ ingredients, dishes, autoClose }`, mỗi món kèm `recipe`, `portions` (số phần còn nấu được), `missing` |
+| POST | /api/admin/stock/ingredients | admin | `{ name, unit: 'g' \| 'ml' \| 'pcs', stock, low }` |
+| PATCH, DELETE | /api/admin/stock/ingredients/:id | admin | sửa `name`, `stock`, `low` / xoá (409 khi còn món dùng) |
+| PUT | /api/admin/stock/recipes/:dishId | admin | `{ recipe: [{ ingredient, qty }] }` cho một phần |
+| POST | /api/admin/stock/dishes | admin | đóng/mở món `{ ids, soldOut }` |
+| PUT | /api/admin/stock/settings | admin | `{ autoClose }` |
+| POST | /api/admin/stock/chat | admin | chatbot kho `{ message, state }` → `{ reply, dishRows, quick, state }` |
 | GET | /api/admin/messages | admin | tin nhắn liên hệ |
 | PATCH, DELETE | /api/admin/messages/:id | admin | `{ read }` / xoá |
 
@@ -51,6 +58,8 @@ Lỗi trả về `{ error, fields? }`. Trạng thái đơn tự tăng mỗi `ORD
 
 `src/chat/engine.js` xử lý theo luật (tìm món, giá, giỏ hàng, đặt bàn, tra đơn). Câu nào luật không hiểu và có
 `ANTHROPIC_API_KEY` thì chuyển sang Claude (`src/chat/claude.js`). Server không lưu hội thoại; trình duyệt gửi lại `state`.
+
+Chatbot kho ở `src/chat/stock.js`, chỉ chạy theo luật. Mọi thay đổi kho và đóng/mở món đi qua `src/stock.js`.
 
 ## Realtime (Socket.IO)
 
@@ -62,6 +71,7 @@ Socket.IO chạy chung cổng 5000 (đường dẫn `/socket.io`, Vite proxy c�
 | `order:unwatch` (id) | client → server | rời phòng |
 | `order:update` (order) | server → client | gửi cho người theo dõi đơn đó và admin |
 | `order:new` (order) | server → admin | đơn mới. Admin gửi JWT ở `auth: { token }` khi kết nối |
+| `stock:update` | server → admin | kho hoặc trạng thái đóng/mở món vừa đổi, trang admin tải lại `/api/admin/stock` |
 | `admin:ready` | server → admin | đã xác nhận quyền admin, đã vào phòng `admins` |
 
 Mọi thay đổi trạng thái phải đi qua `setOrderStatus(id, status)` trong `src/routes/orders.js`

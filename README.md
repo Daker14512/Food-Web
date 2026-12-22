@@ -5,7 +5,7 @@ Cảnh 3D bằng **three.js**, ảnh món thật, **chatbot** tiếng Việt và
 
 Có sẵn: menu, giỏ hàng, mã giảm giá, đặt món (COD hoặc **VNPay**), theo dõi đơn realtime, đặt bàn (giới hạn chỗ mỗi khung giờ),
 form liên hệ, tài khoản khách, trang chi tiết và đánh giá món, xem và huỷ đặt bàn của mình,
-và trang **admin** (dashboard doanh thu, quản lý đơn, đặt bàn, menu kèm tải ảnh món, tin nhắn).
+và trang **admin** (dashboard doanh thu, quản lý đơn, đặt bàn, menu kèm tải ảnh món, **kho nguyên liệu kèm chatbot kho**, tin nhắn).
 
 Không có module native nào phải build (không cần node-gyp, Python hay Visual Studio).
 
@@ -90,6 +90,24 @@ Thay bằng ảnh của bạn: Admin → Menu → Edit → Upload photo (JPG, PN
   (lấy khoá tại https://platform.claude.com, tính phí theo lượt dùng). Đổi model bằng `CHAT_MODEL`.
 - Phần này mới được thử với máy chủ giả lập, chưa thử với khoá thật.
 
+### Kho nguyên liệu và chatbot kho (admin)
+
+Trang **Admin → Stock** và nút chat ở góc phải mọi trang admin. Nhắn cho chatbot bằng tiếng Việt hoặc tiếng Anh:
+
+| Việc | Ví dụ |
+|---|---|
+| Nhập, xuất, kiểm kho | `nhập 5kg bò, 2kg tôm sú` · `trừ 300g cá hồi` · `tôm hùm còn 4 con` · `hết sò điệp` |
+| Hỏi kho | `còn bao nhiêu bơ?` · `tình hình kho` · `món nào hết nguyên liệu?` · `công thức món Tiramisu` |
+| Đóng, mở món | `đóng món Peking Duck` · `đóng các món hết nguyên liệu` · `mở lại các món đủ nguyên liệu` |
+| Khác | `báo khi bò dưới 1kg` · `thêm nguyên liệu mới Húng quế 500g` · `bật tự đóng món` · `hoàn tác` |
+
+- Mỗi đơn tự trừ kho theo công thức món: đơn COD trừ ngay, đơn VNPay trừ khi đã trả tiền.
+- Món bị đóng vẫn hiện trên menu với chữ "Sold out" nhưng không đặt được. "Hide" ở Admin → Menu thì ẩn hẳn.
+- Mặc định chatbot chỉ báo và admin là người đóng món. Bật "tự đóng món" thì món đóng ngay khi không đủ nguyên liệu cho một phần.
+  Việc mở lại luôn do admin làm.
+- **Tồn kho và công thức có sẵn là số ước lượng**, hãy sửa lại theo thực tế ở Admin → Stock. DB cũ được thêm kho mẫu ở lần chạy đầu, dữ liệu đang có giữ nguyên.
+- Chatbot kho chạy theo luật, không cần khoá API.
+
 ## 6. Chạy bản hoàn chỉnh (một cổng duy nhất)
 
 ```bash
@@ -106,7 +124,7 @@ npm start          # backend phục vụ cả web lẫn API ở http://localhost
 | `npm run db:seed` | **Xoá sạch** rồi tạo dữ liệu demo mới (123 đơn trong 30 ngày, 30 lượt đặt bàn, 3 tin nhắn) |
 | `npm run db:reset` | **Xoá sạch**, chỉ giữ menu, mã giảm giá và tài khoản admin |
 
-Collections: `users`, `dishes`, `promos`, `orders`, `reservations`, `messages`, `reviews`.
+Collections: `users`, `dishes`, `ingredients`, `settings`, `promos`, `orders`, `reservations`, `messages`, `reviews`.
 File JSON ở dạng MongoDB Extended JSON nên cũng mở/nhập được bằng MongoDB Compass
 (Add Data → Import JSON) hoặc `mongoimport --jsonArray`.
 Nếu DB trống hoàn toàn, lần chạy server đầu tiên tự tạo menu, mã giảm giá và tài khoản admin.
@@ -114,7 +132,7 @@ Nếu DB trống hoàn toàn, lần chạy server đầu tiên tự tạo menu, 
 ## 8. Kiểm tra
 
 ```bash
-npm test     # 21 test API, realtime và chatbot, cần MongoDB đang chạy (dùng DB riêng aurelia_test_*)
+npm test     # 33 test API, realtime, chatbot và kho, cần MongoDB đang chạy (dùng DB riêng aurelia_test_*)
 ```
 
 Đổi máy chủ test bằng biến `MONGODB_TEST_URI` (mặc định `mongodb://127.0.0.1:27017`).

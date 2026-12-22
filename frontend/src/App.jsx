@@ -20,6 +20,7 @@ const Dashboard = lazy(() => import('./pages/admin/Dashboard'))
 const AdminOrders = lazy(() => import('./pages/admin/AdminOrders'))
 const AdminReservations = lazy(() => import('./pages/admin/AdminReservations'))
 const AdminMenu = lazy(() => import('./pages/admin/AdminMenu'))
+const AdminStock = lazy(() => import('./pages/admin/AdminStock'))
 const AdminMessages = lazy(() => import('./pages/admin/AdminMessages'))
 
 export default function App() {
@@ -42,6 +43,7 @@ export default function App() {
           <Route path="orders" element={<AdminOrders />} />
           <Route path="reservations" element={<AdminReservations />} />
           <Route path="menu" element={<AdminMenu />} />
+          <Route path="stock" element={<AdminStock />} />
           <Route path="messages" element={<AdminMessages />} />
         </Route>
         <Route path="*" element={<Placeholder title="Page not found" />} />

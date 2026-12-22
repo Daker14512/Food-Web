@@ -18,7 +18,7 @@ const VI_MARKS = /[ăâđêôơưàáảãạằắẳẵặầấẩẫậèé�
 const VI_WORDS = /\b(toi|minh|ban|cho|mon|dat|gio|khong|co|gi|bao nhieu|o dau|xin chao|chao|nha hang|nguoi|cam on|goi y|them|huy|dia chi|don hang|muon|mai|nay)\b/
 const EN_WORDS = /\b(the|what|where|when|how|is|are|do|you|have|please|hello|hi|hey|thanks|table|order|menu|can|for|add|book|my|any|open|recommend|under|with)\b/
 
-function detectLang(raw, t, prev) {
+export function detectLang(raw, t, prev) {
   if (VI_MARKS.test(raw)) return 'vi'
   const en = EN_WORDS.test(t)
   if (VI_WORDS.test(t) && !en) return 'vi'
@@ -29,7 +29,7 @@ const viName = (d) => (DISH_VI[d.id] && d.id < 19 ? DISH_VI[d.id][0] : null)
 const has = (t, phrase) => new RegExp(`(^|[^a-z0-9])${phrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![a-z0-9])`).test(t)
 
 // Món được nhắc tới, xếp theo cụm từ khớp dài nhất. "mocktail" không dính "cocktail" vì so khớp nguyên từ
-function findDishes(t, dishes) {
+export function findDishes(t, dishes) {
   const hits = []
   for (const d of dishes) {
     const names = [norm(d.name), ...(DISH_VI[d.id] ? DISH_VI[d.id].map(norm) : [])]
@@ -217,9 +217,20 @@ async function answer({ raw, t, lang, state, user, inBooking }) {
     )
   }
 
-  const dishes = (await Dish.find({ available: true }).sort({ sort: 1, _id: 1 }).lean()).map(toDish)
-  const found = findDishes(t, dishes)
+  const all = (await Dish.find({ available: true }).sort({ sort: 1, _id: 1 }).lean()).map(toDish)
+  const dishes = all.filter((d) => !d.soldOut)
+  const asked = findDishes(t, all)
+  const found = asked.filter((d) => !d.soldOut)
   const label = (d) => (lang === 'vi' && viName(d) ? `${d.name} (${viName(d)})` : d.name)
+
+  // Món khách nhắc tới đang tạm hết: nói rõ và gợi ý món cùng loại
+  if (asked[0]?.soldOut) {
+    const near = dishes.filter((d) => d.category === asked[0].category).slice(0, 3)
+    return out(
+      L(`Tiếc quá, ${label(asked[0])} hiện đang tạm hết.${near.length ? ' Bạn thử các món này nhé:' : ''}`, `Sorry, ${asked[0].name} is sold out right now.${near.length ? ' You might like these instead:' : ''}`),
+      { dishes: near }
+    )
+  }
 
   // Thêm vào giỏ
   if (found.length && re(/\b(them|goi|lay|mua|dat|cho (toi|minh|em|anh)|add|order|buy|i want|i'll have|give me|get me)\b/) && !re(/\?|\b(khong|gia|bao nhieu|how much)\b/)) {

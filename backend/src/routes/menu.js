@@ -15,6 +15,7 @@ export const toDish = (d) => ({
   price: d.price,
   signature: !!d.signature,
   available: d.available !== false,
+  soldOut: !!d.soldOut,
 })
 
 // Điểm trung bình và số đánh giá theo món: Map(id -> { rating, reviews })
@@ -98,6 +99,7 @@ function readDish(b, partial) {
   }
   if (b.signature !== undefined) out.signature = !!b.signature
   if (b.available !== undefined) out.available = !!b.available
+  if (b.soldOut !== undefined) out.soldOut = !!b.soldOut
   if (Object.keys(fields).length) throw new HttpError(400, 'Please check the dish details', fields)
   return out
 }

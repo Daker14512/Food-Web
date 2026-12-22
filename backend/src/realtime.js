@@ -34,9 +34,12 @@ export function attachRealtime(httpServer) {
 
   const onCreated = (order) => io.to('admins').emit('order:new', order)
   const onUpdated = (order) => io.to(`order:${order.id}`).to('admins').emit('order:update', order)
+  const onStock = () => io.to('admins').emit('stock:update')
+  bus.on('stock:updated', onStock)
   bus.on('order:created', onCreated)
   bus.on('order:updated', onUpdated)
   io.on('close', () => {
+    bus.off('stock:updated', onStock)
     bus.off('order:created', onCreated)
     bus.off('order:updated', onUpdated)
   })

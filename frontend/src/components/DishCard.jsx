@@ -11,6 +11,9 @@ export default function DishCard({ dish }) {
       <Link to={`/dish/${dish.id}`} className="relative block aspect-[4/3] overflow-hidden">
         <DishPhoto dish={dish} full className="h-full w-full transition duration-700 group-hover:scale-110" />
         <span className="absolute inset-0 bg-gradient-to-t from-card via-transparent to-transparent" />
+        {dish.soldOut && (
+          <span className="absolute right-3 top-3 rounded-full bg-black/75 px-3 py-1 text-xs text-white">Sold out</span>
+        )}
         {dish.signature && (
           <span className="absolute left-3 top-3 rounded-full bg-gold px-3 py-1 text-xs font-medium text-[#1a1208]">Signature</span>
         )}
@@ -26,9 +29,10 @@ export default function DishCard({ dish }) {
         <div className="mt-4 flex items-center justify-between">
           <button
             onClick={() => add(dish)}
-            className="rounded-full border border-gold px-5 py-2 text-sm text-gold transition hover:bg-gold hover:text-black"
+            disabled={dish.soldOut}
+            className="rounded-full border border-gold px-5 py-2 text-sm text-gold transition enabled:hover:bg-gold enabled:hover:text-black disabled:border-line disabled:text-muted"
           >
-            Add to cart
+            {dish.soldOut ? 'Sold out' : 'Add to cart'}
           </button>
           <Stars value={dish.rating} count={dish.reviews} />
         </div>
