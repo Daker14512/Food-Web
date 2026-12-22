@@ -7,10 +7,11 @@ import { fm } from '../utils/money'
 export default function DishCard({ dish }) {
   const add = useCart((s) => s.add)
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-card transition duration-500 hover:-translate-y-1.5 hover:border-gold hover:shadow-[0_18px_40px_rgba(0,0,0,.5)]">
+    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-card transition duration-500 hover:-translate-y-1.5 hover:border-gold hover:shadow-[0_18px_40px_rgb(var(--shade)/calc(.5*var(--shade-k)))]">
       <Link to={`/dish/${dish.id}`} className="relative block aspect-[4/3] overflow-hidden">
         <DishPhoto dish={dish} full className="h-full w-full transition duration-700 group-hover:scale-110" />
-        <span className="absolute inset-0 bg-gradient-to-t from-card via-transparent to-transparent" />
+        {/* Nền sáng thì lớp mờ này làm ảnh bị trắng, nên chỉ dùng khi tối */}
+        <span className="absolute inset-0 bg-gradient-to-t from-card via-transparent to-transparent [[data-theme=light]_&]:hidden" />
         {dish.soldOut && (
           <span className="absolute right-3 top-3 rounded-full bg-black/75 px-3 py-1 text-xs text-white">Sold out</span>
         )}

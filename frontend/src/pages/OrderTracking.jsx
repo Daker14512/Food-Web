@@ -100,7 +100,7 @@ export default function OrderTracking() {
                   i <= status ? 'border-gold bg-gold shadow-[0_0_12px_#d4af6a]' : 'border-line'
                 }`}
               />
-              <span className={`transition-colors duration-700 ${i <= status ? 'text-white' : 'text-muted'}`}>{s}</span>
+              <span className={`transition-colors duration-700 ${i <= status ? 'text-ink' : 'text-muted'}`}>{s}</span>
             </li>
           ))}
         </ul>

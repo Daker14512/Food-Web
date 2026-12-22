@@ -1,7 +1,7 @@
 // Dùng chung cho các trang admin
 export const chip = (active) =>
   `rounded-full px-3 py-1.5 text-xs transition ${
-    active ? 'bg-gold text-[#1a1208]' : 'border border-line text-white/70 hover:border-gold hover:text-gold'
+    active ? 'bg-gold text-[#1a1208]' : 'border border-line text-ink/70 hover:border-gold hover:text-gold'
   }`
 
 // Ngày hôm nay theo giờ Việt Nam, khớp với backend (todayVN)

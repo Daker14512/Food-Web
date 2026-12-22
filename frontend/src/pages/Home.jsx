@@ -32,12 +32,12 @@ export default function Home() {
 
   return (
     <>
-      <section className="relative overflow-hidden bg-[radial-gradient(ellipse_at_72%_42%,#33251450,transparent_62%)]">
+      <section className="relative overflow-hidden bg-[radial-gradient(ellipse_at_72%_42%,var(--color-glow),transparent_62%)]">
         <div className="mx-auto grid max-w-7xl items-center px-5 pb-14 pt-10 lg:min-h-[calc(100vh-74px)] lg:grid-cols-[5fr_7fr] lg:py-0">
           <div className="relative z-10 text-center lg:text-left">
             <motion.h1
               {...fadeUp(0)}
-              className="bg-gradient-to-r from-gold via-gold-light to-gold bg-clip-text pb-2 font-serif text-4xl leading-[1.12] text-transparent sm:text-5xl xl:text-6xl"
+              className="bg-gradient-to-r from-(--color-gold) via-gold-light to-(--color-gold) bg-clip-text pb-2 font-serif text-4xl leading-[1.12] text-transparent sm:text-5xl xl:text-6xl"
             >
               The Art of <span className="whitespace-nowrap">Asian–European</span> Cuisine
             </motion.h1>
@@ -93,12 +93,12 @@ export default function Home() {
         </dl>
       </section>
 
-      <section className="relative grid min-h-[60vh] place-items-center overflow-hidden px-5 text-center">
+      <section data-theme="dark" className="relative grid min-h-[60vh] place-items-center overflow-hidden px-5 text-center">
         <img src="/photos/table.webp" alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-bg/75" />
         <Reveal className="relative">
           <h2 className="font-serif text-4xl md:text-5xl">Your table is waiting</h2>
-          <p className="mx-auto mb-8 mt-4 max-w-md leading-8 text-white/80">Pick a time online, or ask the assistant in the corner to book it for you.</p>
+          <p className="mx-auto mb-8 mt-4 max-w-md leading-8 text-ink/80">Pick a time online, or ask the assistant in the corner to book it for you.</p>
           <Link to="/reservation" className={`inline-block ${goldBtn}`}>Reserve a table</Link>
         </Reveal>
       </section>

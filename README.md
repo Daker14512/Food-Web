@@ -4,6 +4,7 @@ React 19 + Vite + Tailwind (frontend) · Express 5 + **MongoDB (Mongoose)** + So
 Cảnh 3D bằng **three.js**, ảnh món thật, **chatbot** tiếng Việt và tiếng Anh.
 
 Có sẵn: menu, giỏ hàng, mã giảm giá, đặt món (COD hoặc **VNPay**), theo dõi đơn realtime, đặt bàn (giới hạn chỗ mỗi khung giờ),
+nút chuyển **chế độ sáng/tối** (nhớ lựa chọn trên trình duyệt; màu nằm trong `frontend/src/index.css`),
 form liên hệ, tài khoản khách, trang chi tiết và đánh giá món, xem và huỷ đặt bàn của mình,
 và trang **admin** (dashboard doanh thu, quản lý đơn, đặt bàn, menu kèm tải ảnh món, **kho nguyên liệu kèm chatbot kho**, tin nhắn).
 

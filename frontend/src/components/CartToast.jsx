@@ -31,7 +31,7 @@ export default function CartToast() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -16 }}
             transition={{ duration: 0.3 }}
-            className="pointer-events-auto flex items-center gap-3 rounded-full border border-gold/60 bg-bg2 py-2 pl-2 pr-5 text-sm shadow-[0_12px_40px_rgba(0,0,0,.6)]"
+            className="pointer-events-auto flex items-center gap-3 rounded-full border border-gold/60 bg-bg2 py-2 pl-2 pr-5 text-sm shadow-[0_12px_40px_rgb(var(--shade)/calc(.6*var(--shade-k)))]"
           >
             <DishPhoto dish={last.dish} className="h-10 w-10 rounded-full" />
             <span>

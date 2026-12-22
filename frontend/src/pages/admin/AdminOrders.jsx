@@ -166,18 +166,18 @@ export default function AdminOrders() {
                 </ul>
                 <div className="space-y-1 text-muted">
                   <p>
-                    <span className="text-white">Address:</span> {o.customer.address}
+                    <span className="text-ink">Address:</span> {o.customer.address}
                   </p>
                   <p>
-                    <span className="text-white">Payment:</span> {o.customer.pay === 'vnpay' ? 'VNPay' : 'Cash on delivery'} ({PAY[o.payment?.status] || 'unpaid'})
+                    <span className="text-ink">Payment:</span> {o.customer.pay === 'vnpay' ? 'VNPay' : 'Cash on delivery'} ({PAY[o.payment?.status] || 'unpaid'})
                   </p>
                   {o.customer.note && (
                     <p>
-                      <span className="text-white">Note:</span> {o.customer.note}
+                      <span className="text-ink">Note:</span> {o.customer.note}
                     </p>
                   )}
                   <p>
-                    <span className="text-white">Last update:</span> {fmtTime(o.updatedAt)}
+                    <span className="text-ink">Last update:</span> {fmtTime(o.updatedAt)}
                   </p>
                   <Link to={`/orders/${o.id}`} className="inline-block pt-1 text-gold hover:underline">
                     Open customer tracking page

@@ -143,6 +143,7 @@ function Side({ k, last, children }) {
   return (
     <div
       data-side={k}
+      data-theme={outside ? 'dark' : undefined}
       className="absolute overflow-hidden"
       style={{
         left: left ? -lip : PAGE_W,
@@ -317,7 +318,7 @@ export default function MenuBook({ ref }) {
                   width: PAGE_W + LIP,
                   height: PAGE_H + 2 * LIP,
                   borderRadius: right ? '0 14px 14px 0' : '14px 0 0 14px',
-                  boxShadow: '0 22px 40px rgba(0,0,0,.65)',
+                  boxShadow: '0 22px 40px rgb(var(--shade) / calc(.65 * var(--shade-k)))',
                   transform: 'translateZ(-2px)',
                 }}
               />
