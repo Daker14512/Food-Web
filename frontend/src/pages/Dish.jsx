@@ -131,14 +131,18 @@ export default function Dish() {
             {dish.signature && <span className="text-sm text-gold">Signature dish</span>}
           </p>
           <p className="mt-5 max-w-md leading-8 text-white/80">{dish.desc}</p>
-          <div className="mt-8 flex flex-wrap items-center gap-5">
-            <div className="flex items-center gap-3">
-              <button className={step} onClick={() => setQty((q) => Math.max(1, q - 1))} aria-label="Decrease">−</button>
-              <b className="w-6 text-center text-lg">{qty}</b>
-              <button className={step} onClick={() => setQty((q) => Math.min(20, q + 1))} aria-label="Increase">+</button>
+          {dish.soldOut ? (
+            <p className="mt-8 w-fit rounded-xl border border-line px-5 py-3 text-muted">This dish is sold out for now. Please check back later.</p>
+          ) : (
+            <div className="mt-8 flex flex-wrap items-center gap-5">
+              <div className="flex items-center gap-3">
+                <button className={step} onClick={() => setQty((q) => Math.max(1, q - 1))} aria-label="Decrease">−</button>
+                <b className="w-6 text-center text-lg">{qty}</b>
+                <button className={step} onClick={() => setQty((q) => Math.min(20, q + 1))} aria-label="Increase">+</button>
+              </div>
+              <button onClick={() => add(dish, qty)} className={goldBtn}>Add {fm(dish.price * qty)}</button>
             </div>
-            <button onClick={() => add(dish, qty)} className={goldBtn}>Add {fm(dish.price * qty)}</button>
-          </div>
+          )}
           <p className="mt-6 text-sm text-muted">Allergies or special requests? Add them to the kitchen note at checkout.</p>
         </div>
       </section>

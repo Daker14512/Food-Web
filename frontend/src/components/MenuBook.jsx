@@ -39,16 +39,20 @@ function Row({ d, onAdd, active }) {
         </div>
         <p className="text-xs leading-snug text-muted">{d.desc}</p>
       </div>
-      <button
-        onClick={(e) => {
-          e.stopPropagation()
-          onAdd(d)
-        }}
-        className="h-7 w-7 flex-none rounded-full border border-gold text-gold transition hover:bg-gold hover:text-black"
-        aria-label={`Add ${d.name}`}
-      >
-        +
-      </button>
+      {d.soldOut ? (
+        <span className="w-7 flex-none text-center text-[10px] leading-tight text-muted">Sold out</span>
+      ) : (
+        <button
+          onClick={(e) => {
+            e.stopPropagation()
+            onAdd(d)
+          }}
+          className="h-7 w-7 flex-none rounded-full border border-gold text-gold transition hover:bg-gold hover:text-black"
+          aria-label={`Add ${d.name}`}
+        >
+          +
+        </button>
+      )}
     </div>
   )
 }

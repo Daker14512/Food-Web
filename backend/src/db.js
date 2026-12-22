@@ -1,8 +1,8 @@
 import mongoose from 'mongoose'
 import bcrypt from 'bcryptjs'
 import { config } from './config.js'
-import { Dish, Promo, User } from './models.js'
-import { seedDishes, seedPromos } from './seed.js'
+import { Dish, Ingredient, Promo, User } from './models.js'
+import { seedDishes, seedIngredients, seedPromos, seedRecipes } from './seed.js'
 
 export async function connectDb(uri = config.mongoUri) {
   await mongoose.connect(uri, { serverSelectionTimeoutMS: 8000 })
@@ -21,6 +21,18 @@ export async function ensureSeed() {
     await Dish.bulkWrite(
       seedDishes.map((s) => ({
         updateOne: { filter: { _id: s._id, name: s.name, image: { $exists: false } }, update: { $set: { image: s.image } } },
+      }))
+    )
+  }
+  // DB tạo từ bản chưa có kho: thêm kho mẫu, và công thức mẫu cho món gốc còn đúng tên mà chưa từng có công thức
+  if (!(await Ingredient.exists({}))) {
+    await Ingredient.insertMany(seedIngredients)
+    await Dish.bulkWrite(
+      seedDishes.map((s) => ({
+        updateOne: {
+          filter: { _id: s._id, name: s.name, $or: [{ recipe: { $exists: false } }, { recipe: { $size: 0 } }] },
+          update: { $set: { recipe: seedRecipes[s._id] } },
+        },
       }))
     )
   }

@@ -5,6 +5,7 @@ import { round2, todayVN } from '../util.js'
 import { adminMenu } from './menu.js'
 import { adminMessages } from './contact.js'
 import { adminUploads } from './uploads.js'
+import { adminStock } from './stock.js'
 
 const DAY = 86400000
 
@@ -22,6 +23,7 @@ const r = Router()
 r.use('/menu', adminMenu)
 r.use('/messages', adminMessages)
 r.use('/uploads', adminUploads)
+r.use('/stock', adminStock)
 r.use(requireAdmin)
 
 // Số liệu cho dashboard. ?days=7|30|90 (mặc định 30)

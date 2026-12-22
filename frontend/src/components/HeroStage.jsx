@@ -65,9 +65,13 @@ export default function HeroStage({ dishes }) {
             >
               <Link to={`/dish/${dish.id}`} className="font-serif text-2xl hover:text-gold">{dish.name}</Link>
               <p className="mt-1 text-sm text-muted">{dish.desc}</p>
-              <button onClick={() => add(dish)} className="mt-2 text-sm text-gold underline underline-offset-4 hover:text-gold-light">
-                Add to cart for {fm(dish.price)}
-              </button>
+              {dish.soldOut ? (
+                <p className="mt-2 text-sm text-muted">Sold out for now</p>
+              ) : (
+                <button onClick={() => add(dish)} className="mt-2 text-sm text-gold underline underline-offset-4 hover:text-gold-light">
+                  Add to cart for {fm(dish.price)}
+                </button>
+              )}
             </motion.div>
           </AnimatePresence>
         </div>

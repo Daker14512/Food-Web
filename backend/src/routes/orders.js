@@ -5,6 +5,7 @@ import { Dish, Order } from '../models.js'
 import { findPromo } from './promos.js'
 import { HttpError, PHONE_RE, round2, shortId, str } from '../util.js'
 import { bus } from '../events.js'
+import { takeStock } from '../stock.js'
 
 export const STEPS = ['Order received', 'Preparing your dishes', 'Out for delivery', 'Delivered']
 export const ORDER_ID_RE = /^AU-[A-Z2-9]{6}$/
@@ -55,6 +56,7 @@ export async function setPayment(id, payment) {
   if (!o) return null
   const order = toOrder(o)
   bus.emit('order:updated', order)
+  if (payment.status === 'paid') await takeStock(id)
   return order
 }
 
@@ -94,6 +96,7 @@ r.post('/', optionalAuth, async (req, res) => {
   const items = [...qty].map(([id, q]) => {
     const d = dishes.get(id)
     if (!d) throw new HttpError(400, `A dish in your cart is no longer available (#${id})`)
+    if (d.soldOut) throw new HttpError(400, `${d.name} is sold out right now. Please remove it from your cart to continue`)
     return { id: d._id, name: d.name, emoji: d.emoji, price: d.price, qty: q }
   })
 
@@ -125,6 +128,8 @@ r.post('/', optionalAuth, async (req, res) => {
   })
   const order = toOrder(o.toObject())
   bus.emit('order:created', order)
+  // Đơn VNPay chỉ trừ kho khi đã trả tiền (setPayment), vì khách có thể bỏ giữa chừng
+  if (customer.pay === 'cod') await takeStock(order.id)
   res.status(201).json(order)
 })
 
