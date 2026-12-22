@@ -1,10 +1,10 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { dishes } from '../data/dishes'
 import { useCart } from '../store/cartStore'
+import { useMenu } from '../store/menuStore'
+import { Link } from 'react-router-dom'
+import DishPhoto from './DishPhoto'
 
 const TOTAL = 4 // số tờ giấy
-const by = (c) => dishes.filter((d) => d.category === c)
-const mains = by('Mains')
 
 function Rule() {
   return (
@@ -19,9 +19,13 @@ function Rule() {
 function Row({ d, onAdd, active }) {
   return (
     <div className={`flex items-center gap-3 rounded-xl py-1.5 transition ${active ? 'bg-gold/20' : ''}`}>
-      <div className="grid h-[68px] w-[68px] flex-none place-items-center rounded-full border border-gold bg-[radial-gradient(#4a3a20,#1d1812)] text-4xl transition duration-500 hover:rotate-6 hover:scale-110">
-        {d.emoji}
-      </div>
+      <Link
+        to={`/dish/${d.id}`}
+        onClick={(e) => e.stopPropagation()}
+        className="block h-[68px] w-[68px] flex-none overflow-hidden rounded-full border border-gold transition duration-500 hover:rotate-6 hover:scale-110"
+      >
+        <DishPhoto dish={d} className="h-full w-full" />
+      </Link>
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-baseline gap-x-2">
           <b className="font-serif text-[17px] font-medium">{d.name}</b>
@@ -93,6 +97,9 @@ function Face({ back, cover, children }) {
 
 export default function MenuBook({ n, onChange, highlight }) {
   const add = useCart((s) => s.add)
+  const dishes = useMenu((s) => s.dishes)
+  const by = (c) => dishes.filter((d) => d.category === c)
+  const mains = by('Mains')
   const wrap = useRef(null)
   const [w, setW] = useState(950)
   const [moving, setMoving] = useState({})
@@ -132,7 +139,9 @@ export default function MenuBook({ n, onChange, highlight }) {
           </h2>
           <Rule />
           <p className="mt-3 text-xs uppercase tracking-[0.4em] text-gold">Fine Dining · Since 2010</p>
-          <div className="mx-auto mt-6 text-7xl">🥩</div>
+          {dishes.length > 0 && (
+            <DishPhoto dish={dishes.find((d) => d.signature) || dishes[0]} full className="mx-auto mt-6 h-36 w-36 rounded-full border border-gold" />
+          )}
           <p className="mt-4 text-xs text-muted">Click to open</p>
         </div>
       </div>,

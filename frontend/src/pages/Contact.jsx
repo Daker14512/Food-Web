@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { inputCls, goldBtn } from '../utils/ui'
+import { api, errMsg, errFields } from '../api/client'
 
 const info = [
   ['📍', 'Address', '128 Nguyen Hue Street, District 1, Ho Chi Minh City'],
@@ -13,12 +14,24 @@ const empty = { name: '', email: '', topic: 'General inquiry', message: '' }
 export default function Contact() {
   const [f, setF] = useState(empty)
   const [sent, setSent] = useState(false)
+  const [busy, setBusy] = useState(false)
+  const [err, setErr] = useState({})
   const set = (k) => (e) => setF({ ...f, [k]: e.target.value })
 
-  const submit = (e) => {
+  // Tin nhắn lưu vào MongoDB, nhân viên đọc ở trang Admin > Messages
+  const submit = async (e) => {
     e.preventDefault()
-    setSent(true)
-    setF(empty)
+    setBusy(true)
+    setErr({})
+    setSent(false)
+    try {
+      await api.post('/contact', f)
+      setSent(true)
+      setF(empty)
+    } catch (e) {
+      setErr({ ...errFields(e), form: errMsg(e) })
+    }
+    setBusy(false)
   }
 
   return (
@@ -44,6 +57,15 @@ export default function Contact() {
               </div>
             </div>
           ))}
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=128+Nguyen+Hue+Street+District+1+Ho+Chi+Minh+City"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-block text-sm text-gold underline underline-offset-4"
+          >
+            Open in Google Maps
+          </a>
+          <img src="/photos/evening-hall.webp" alt="Tables set for the evening" loading="lazy" className="aspect-[3/2] w-full rounded-2xl object-cover" />
         </div>
 
         <form onSubmit={submit} className="space-y-4">
@@ -69,7 +91,12 @@ export default function Contact() {
             value={f.message}
             onChange={set('message')}
           />
-          <button className={`w-full ${goldBtn}`}>Send message</button>
+          {Object.entries(err).map(([k, v]) => (
+            <p key={k} className="text-sm text-red-400">{v}</p>
+          ))}
+          <button disabled={busy} className={`w-full disabled:opacity-60 ${goldBtn}`}>
+            {busy ? 'Sending…' : 'Send message'}
+          </button>
           {sent && <p className="text-center text-sm text-gold">Thank you! We will reply soon.</p>}
         </form>
       </div>

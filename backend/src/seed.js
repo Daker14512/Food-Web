@@ -1,7 +1,17 @@
-const d = (id, category, emoji, name, desc, price, signature = false) =>
-  ({ id, category, emoji, name, desc, price, signature })
+// Dữ liệu gốc của menu và mã giảm giá (giá tính bằng USD)
+// Ảnh nằm trong frontend/public/dishes (nguồn và giấy phép: trang /credits)
+const IMAGES = [
+  'oysters', 'salmon-salad', 'tempura', 'dumplings', 'wagyu', 'lobster',
+  'truffle-spaghetti', 'peking-duck', 'sashimi', 'lamb-curry', 'miso-cod', 'tiramisu',
+  'creme-brulee', 'lava-cake', 'panna-cotta', 'red-wine', 'cocktail', 'matcha',
+  'mocktail',
+]
+export const seedImage = (id) => (IMAGES[id] ? `/dishes/${IMAGES[id]}.webp` : '')
 
-export const dishes = [
+const d = (id, category, emoji, name, desc, price, signature = false) =>
+  ({ _id: id, category, emoji, image: seedImage(id), name, desc, price, signature, sort: id })
+
+export const seedDishes = [
   d(0, 'Starters', '🦪', 'Baked Oysters Parmesan', 'Fresh oysters baked with garlic butter and parmesan', 18),
   d(1, 'Starters', '🥗', 'Smoked Salmon Salad', 'Micro greens, passion fruit dressing', 15),
   d(2, 'Starters', '🍤', 'Tiger Prawn Tempura', 'Crisp, served with wasabi mayo', 16),
@@ -22,3 +32,5 @@ export const dishes = [
   d(17, 'Drinks', '🍵', 'Japanese Matcha', 'Hand-whisked Uji matcha', 8),
   d(18, 'Drinks', '🍹', 'Tropical Mocktail', 'Passion fruit, mango, mint', 8),
 ]
+
+export const seedPromos = [{ _id: 'AURELIA10', rate: 0.1 }]

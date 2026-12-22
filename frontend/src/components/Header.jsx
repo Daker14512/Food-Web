@@ -15,6 +15,7 @@ export default function Header() {
   const [open, setOpen] = useState(false)
   const count = useCart((s) => s.items.reduce((a, i) => a + i.qty, 0))
   const { user, logout } = useAuth()
+  const nav = user?.role === 'admin' ? [...links, { to: '/admin', label: 'Admin' }] : links
 
   const linkClass = ({ isActive }) =>
     `text-sm transition-colors hover:text-gold ${isActive ? 'text-gold' : 'text-white/80'}`
@@ -37,7 +38,7 @@ export default function Header() {
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
-          {links.map((l) => (
+          {nav.map((l) => (
             <NavLink key={l.to} to={l.to} end={l.to === '/'} className={linkClass}>
               {l.label}
             </NavLink>
@@ -60,7 +61,7 @@ export default function Header() {
 
       {open && (
         <nav className="flex flex-col gap-4 border-t border-line px-5 py-4 md:hidden">
-          {links.map((l) => (
+          {nav.map((l) => (
             <NavLink key={l.to} to={l.to} end={l.to === '/'} className={linkClass} onClick={() => setOpen(false)}>
               {l.label}
             </NavLink>

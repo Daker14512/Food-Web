@@ -3,9 +3,12 @@ import { Link, useNavigate } from 'react-router-dom'
 import { useCart } from '../store/cartStore'
 import { useOrders } from '../store/orderStore'
 import { useAuth } from '../store/authStore'
+import DishPhoto from '../components/DishPhoto'
 import OrderSummary from '../components/OrderSummary'
-import { totals } from '../utils/money'
+import { totals, fm } from '../utils/money'
 import { inputCls, goldBtn } from '../utils/ui'
+import { errMsg, errFields } from '../api/client'
+import { payWithVnpay } from '../api/payments'
 function Err({ msg }) {
   return msg ? <p className="mt-1 text-xs text-red-400">{msg}</p> : null
 }
@@ -17,7 +20,8 @@ export default function Checkout() {
   const t = totals(items, promo)
 
   const [f, setF] = useState({ name: user?.name || '', phone: '', address: '', note: '', pay: 'cod' })
-  const [err , setErr] = useState({})
+  const [err, setErr] = useState({})
+  const [busy, setBusy] = useState(false)
   const set = (k) => (e) => setF({ ...f, [k]: e.target.value })
 
   if (!items.length) {
@@ -29,7 +33,7 @@ export default function Checkout() {
     )
   }
 
-  const submit = (e) => {
+  const submit = async (e) => {
     e.preventDefault()
     const er = {}
     if (!f.name.trim()) er.name = 'Please enter your name'
@@ -38,9 +42,23 @@ export default function Checkout() {
     setErr(er)
     if (Object.keys(er).length) return
 
-    const id = place({ items, promo, totals: t, customer: f })
-    clear()
-    navigate(`/orders/${id}`)
+    setBusy(true)
+    try {
+      const order = await place({ items, promo, customer: f })
+      clear()
+      if (f.pay === 'vnpay') {
+        // Đơn đã tạo; nếu không mở được cổng thanh toán thì khách trả lại ở trang theo dõi đơn
+        try {
+          return await payWithVnpay(order.id)
+        } catch {
+          // rơi xuống chuyển trang bên dưới
+        }
+      }
+      navigate(`/orders/${order.id}`)
+    } catch (e) {
+      setErr({ ...errFields(e), form: errMsg(e) })
+      setBusy(false)
+    }
   }
 
   return (
@@ -69,7 +87,7 @@ export default function Checkout() {
           <h2 className="pt-2 font-serif text-xl text-gold">Payment method</h2>
           {[
             ['cod', 'Cash on delivery (COD)'],
-            ['vnpay', 'VNPay (sandbox, connects to backend later)'],
+            ['vnpay', 'VNPay (ATM card, QR, e-wallet)'],
           ].map(([v, label]) => (
             <label
               key={v}
@@ -86,14 +104,19 @@ export default function Checkout() {
         <aside className="h-fit rounded-2xl border border-line bg-card p-6">
           <h2 className="mb-4 font-serif text-xl text-gold">Your order</h2>
           {items.map((i) => (
-            <p key={i.id} className="flex justify-between py-1 text-sm">
-              <span>{i.qty} × {i.name}</span>
+            <p key={i.id} className="flex items-center gap-3 py-1.5 text-sm">
+              <DishPhoto dish={i} className="h-10 w-10 flex-none rounded-lg" />
+              <span className="flex-1">{i.qty} × {i.name}</span>
+              <span className="text-muted">{fm(i.price * i.qty)}</span>
             </p>
           ))}
           <div className="mt-3 border-t border-line pt-3">
-            <OrderSummary t={t} promo={promo} />
+            <OrderSummary t={t} promo={promo?.code} />
           </div>
-          <button className={`mt-6 w-full ${goldBtn}`}>Place order</button>
+          <Err msg={err.form} />
+          <button disabled={busy} className={`mt-6 w-full disabled:opacity-60 ${goldBtn}`}>
+            {busy ? 'Placing order…' : f.pay === 'vnpay' ? 'Place order & pay' : 'Place order'}
+          </button>
         </aside>
       </form>
     </section>

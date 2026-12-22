@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useCart } from '../store/cartStore'
+import DishPhoto from '../components/DishPhoto'
 import OrderSummary from '../components/OrderSummary'
 import { totals, fm } from '../utils/money'
 import { inputCls, goldBtn } from '../utils/ui'
@@ -11,8 +12,8 @@ export default function Cart() {
   const [msg, setMsg] = useState('')
   const t = totals(items, promo)
 
-  const apply = () => {
-    setMsg(applyPromo(code) ? 'Promo applied' : 'Invalid promo code')
+  const apply = async () => {
+    setMsg((await applyPromo(code)) ? 'Promo applied' : 'Invalid promo code')
     setCode('')
   }
 
@@ -37,14 +38,12 @@ export default function Cart() {
         <div className="rounded-2xl border border-line bg-card p-5">
           {items.map((i) => (
             <div key={i.id} className="flex items-center gap-4 border-b border-line py-4 last:border-0">
-              <div className="grid h-16 w-16 flex-none place-items-center rounded-full border border-gold bg-[radial-gradient(#4a3a20,#1d1812)] text-3xl">
-                {i.emoji}
-              </div>
+              <DishPhoto dish={i} className="h-16 w-16 flex-none rounded-full border border-gold" />
               <div className="min-w-0 flex-1">
                 <p className="font-serif text-lg">{i.name}</p>
                 <p className="text-sm text-muted">{fm(i.price)}</p>
               </div>
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-2 max-sm:flex-col-reverse">
                 <button onClick={() => setQty(i.id, i.qty - 1)} className="h-8 w-8 rounded-full border border-line text-gold hover:border-gold" aria-label="Decrease">−</button>
                 <b className="w-6 text-center">{i.qty}</b>
                 <button onClick={() => setQty(i.id, i.qty + 1)} className="h-8 w-8 rounded-full border border-line text-gold hover:border-gold" aria-label="Increase">+</button>
@@ -74,11 +73,11 @@ export default function Cart() {
           {msg && <p className="mb-2 text-xs text-muted">{msg}</p>}
           {promo && (
             <button onClick={removePromo} className="mb-2 text-xs text-gold underline">
-              Remove {promo}
+              Remove {promo.code}
             </button>
           )}
 
-          <OrderSummary t={t} promo={promo} />
+          <OrderSummary t={t} promo={promo?.code} />
           <Link to="/checkout" className={`mt-6 block text-center ${goldBtn}`}>
             Checkout
           </Link>

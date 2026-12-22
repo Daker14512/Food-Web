@@ -1,0 +1,34 @@
+[
+  {
+    "_id": {
+      "$oid": "6b18546b9e3c229ff6437d46"
+    },
+    "name": "Aurelia Admin",
+    "email": "admin@aurelia.vn",
+    "passwordHash": "$2b$10$1pcLgqQPt4ArPN9fUJjjPOkuiO072h6HLp0YeTL7N4QnUa46X/76i",
+    "role": "admin",
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.947Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.947Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b18546c9e3c229ff6437d47"
+    },
+    "name": "Nguyen Van An",
+    "email": "khach@aurelia.vn",
+    "passwordHash": "$2b$10$AnJsV6EJau76nb5NqxP71uDSASSa6UesmijKNfrr..iEwaqiSjTkm",
+    "role": "customer",
+    "createdAt": {
+      "$date": "2026-12-08T19:03:08.031Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:08.031Z"
+    },
+    "__v": 0
+  }
+]
