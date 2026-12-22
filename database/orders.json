@@ -1,0 +1,6158 @@
+[
+  {
+    "_id": "AU-26BDXH",
+    "user": null,
+    "items": [
+      {
+        "id": 2,
+        "name": "Tiger Prawn Tempura",
+        "emoji": "🍤",
+        "price": 16,
+        "qty": 1
+      },
+      {
+        "id": 7,
+        "name": "Peking Duck",
+        "emoji": "🦆",
+        "price": 66,
+        "qty": 1
+      },
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 116,
+      "disc": 0,
+      "service": 5.8,
+      "total": 121.8,
+      "count": 3
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0918865000",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 3045000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-22T13:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-22T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-2EZY3Y",
+    "user": null,
+    "items": [
+      {
+        "id": 12,
+        "name": "Vanilla Crème Brûlée",
+        "emoji": "🍮",
+        "price": 9,
+        "qty": 1
+      },
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 45,
+      "disc": 0,
+      "service": 2.25,
+      "total": 47.25,
+      "count": 3
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0989804381",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-16T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-16T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-16T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-2N5HJJ",
+    "user": null,
+    "items": [
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 17,
+        "name": "Japanese Matcha",
+        "emoji": "🍵",
+        "price": 8,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 34,
+      "disc": 0,
+      "service": 1.7,
+      "total": 35.7,
+      "count": 3
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0986834041",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 2,
+    "payment": {
+      "status": "unpaid"
+    },
+    "createdAt": {
+      "$date": "2026-12-08T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-2VGBKP",
+    "user": null,
+    "items": [
+      {
+        "id": 4,
+        "name": "Wagyu A5 Steak",
+        "emoji": "🥩",
+        "price": 125,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 250,
+      "disc": 0,
+      "service": 12.5,
+      "total": 262.5,
+      "count": 2
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0983092477",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 6562500,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-24T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-24T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-3RSAJZ",
+    "user": {
+      "$oid": "6b18546c9e3c229ff6437d47"
+    },
+    "items": [
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 1
+      },
+      {
+        "id": 13,
+        "name": "Chocolate Lava Cake",
+        "emoji": "🍫",
+        "price": 11,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 45,
+      "disc": 0,
+      "service": 2.25,
+      "total": 47.25,
+      "count": 2
+    },
+    "customer": {
+      "name": "Nguyen Van An",
+      "phone": "0960351426",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 1181250,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-28T13:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-28T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-28T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-3Y67KE",
+    "user": null,
+    "items": [
+      {
+        "id": 11,
+        "name": "Classic Tiramisu",
+        "emoji": "🍰",
+        "price": 10,
+        "qty": 2
+      },
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 2
+      },
+      {
+        "id": 12,
+        "name": "Vanilla Crème Brûlée",
+        "emoji": "🍮",
+        "price": 9,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 65,
+      "disc": 0,
+      "service": 3.25,
+      "total": 68.25,
+      "count": 5
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0952162023",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 1706250,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-22T15:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-22T15:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T15:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-48T49K",
+    "user": null,
+    "items": [
+      {
+        "id": 2,
+        "name": "Tiger Prawn Tempura",
+        "emoji": "🍤",
+        "price": 16,
+        "qty": 2
+      },
+      {
+        "id": 5,
+        "name": "Butter-Grilled Lobster",
+        "emoji": "🦞",
+        "price": 138,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 170,
+      "disc": 0,
+      "service": 8.5,
+      "total": 178.5,
+      "count": 3
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0957469599",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-21T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-21T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-21T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-4EUUV4",
+    "user": {
+      "$oid": "6b18546c9e3c229ff6437d47"
+    },
+    "items": [
+      {
+        "id": 10,
+        "name": "Miso Glazed Cod",
+        "emoji": "🐟",
+        "price": 72,
+        "qty": 2
+      },
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 2
+      },
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 230,
+      "disc": 0,
+      "service": 11.5,
+      "total": 241.5,
+      "count": 6
+    },
+    "customer": {
+      "name": "Nguyen Van An",
+      "phone": "0911350500",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 1,
+    "payment": {
+      "status": "unpaid"
+    },
+    "createdAt": {
+      "$date": "2026-12-08T12:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T12:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-4MSA8Q",
+    "user": null,
+    "items": [
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 1
+      },
+      {
+        "id": 10,
+        "name": "Miso Glazed Cod",
+        "emoji": "🐟",
+        "price": 72,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 156,
+      "disc": 0,
+      "service": 7.8,
+      "total": 163.8,
+      "count": 3
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0924418069",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-07T14:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-07T14:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-07T14:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-59G3Z2",
+    "user": null,
+    "items": [
+      {
+        "id": 9,
+        "name": "Indian Lamb Curry",
+        "emoji": "🍛",
+        "price": 36,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 36,
+      "disc": 0,
+      "service": 1.8,
+      "total": 37.8,
+      "count": 1
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0940349165",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 945000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-12-04T12:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-04T12:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-04T12:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-5BMAKA",
+    "user": null,
+    "items": [
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 2
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 24,
+      "disc": 2.4,
+      "service": 1.08,
+      "total": 22.68,
+      "count": 2
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0985960188",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-28T10:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-28T10:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-28T10:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-5KA565",
+    "user": null,
+    "items": [
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 1
+      },
+      {
+        "id": 2,
+        "name": "Tiger Prawn Tempura",
+        "emoji": "🍤",
+        "price": 16,
+        "qty": 2
+      },
+      {
+        "id": 9,
+        "name": "Indian Lamb Curry",
+        "emoji": "🍛",
+        "price": 36,
+        "qty": 2
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 113,
+      "disc": 11.3,
+      "service": 5.09,
+      "total": 106.79,
+      "count": 5
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0921935376",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 2669625,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-12-05T16:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-05T16:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-05T16:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-5NB84B",
+    "user": {
+      "$oid": "6b18546c9e3c229ff6437d47"
+    },
+    "items": [
+      {
+        "id": 18,
+        "name": "Tropical Mocktail",
+        "emoji": "🍹",
+        "price": 8,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 16,
+      "disc": 0,
+      "service": 0.8,
+      "total": 16.8,
+      "count": 2
+    },
+    "customer": {
+      "name": "Nguyen Van An",
+      "phone": "0916100319",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-20T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-20T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-5REZ65",
+    "user": null,
+    "items": [
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 12,
+        "name": "Vanilla Crème Brûlée",
+        "emoji": "🍮",
+        "price": 9,
+        "qty": 1
+      },
+      {
+        "id": 2,
+        "name": "Tiger Prawn Tempura",
+        "emoji": "🍤",
+        "price": 16,
+        "qty": 2
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 59,
+      "disc": 5.9,
+      "service": 2.66,
+      "total": 55.76,
+      "count": 4
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0954641367",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-23T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-23T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-5SCA77",
+    "user": null,
+    "items": [
+      {
+        "id": 7,
+        "name": "Peking Duck",
+        "emoji": "🦆",
+        "price": 66,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 132,
+      "disc": 0,
+      "service": 6.6,
+      "total": 138.6,
+      "count": 2
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0968553937",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 3465000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-25T14:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-25T14:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T14:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-5YZS75",
+    "user": null,
+    "items": [
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 9,
+      "disc": 0,
+      "service": 0.45,
+      "total": 9.45,
+      "count": 1
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0992523782",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 236250,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-22T15:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-22T15:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T15:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-67NADJ",
+    "user": null,
+    "items": [
+      {
+        "id": 11,
+        "name": "Classic Tiramisu",
+        "emoji": "🍰",
+        "price": 10,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 20,
+      "disc": 0,
+      "service": 1,
+      "total": 21,
+      "count": 2
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0929216392",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-03T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-03T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-03T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-67UUKQ",
+    "user": null,
+    "items": [
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 12,
+        "name": "Vanilla Crème Brûlée",
+        "emoji": "🍮",
+        "price": 9,
+        "qty": 2
+      },
+      {
+        "id": 13,
+        "name": "Chocolate Lava Cake",
+        "emoji": "🍫",
+        "price": 11,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 58,
+      "disc": 0,
+      "service": 2.9,
+      "total": 60.9,
+      "count": 5
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0979922761",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 2,
+    "payment": {
+      "status": "unpaid"
+    },
+    "createdAt": {
+      "$date": "2026-12-08T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-67Z9TQ",
+    "user": null,
+    "items": [
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 12,
+      "disc": 0,
+      "service": 0.6,
+      "total": 12.6,
+      "count": 1
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0938691161",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 315000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-28T15:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-28T15:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-28T15:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-69SP8K",
+    "user": null,
+    "items": [
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 2
+      },
+      {
+        "id": 8,
+        "name": "Sashimi Selection",
+        "emoji": "🍣",
+        "price": 50,
+        "qty": 1
+      },
+      {
+        "id": 5,
+        "name": "Butter-Grilled Lobster",
+        "emoji": "🦞",
+        "price": 138,
+        "qty": 2
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 362,
+      "disc": 36.2,
+      "service": 16.29,
+      "total": 342.09,
+      "count": 5
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0932082554",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-29T18:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-29T18:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-29T18:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-6EH5FT",
+    "user": null,
+    "items": [
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 30,
+      "disc": 0,
+      "service": 1.5,
+      "total": 31.5,
+      "count": 2
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0933493645",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-29T13:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-29T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-29T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-6NCW69",
+    "user": null,
+    "items": [
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 2
+      },
+      {
+        "id": 12,
+        "name": "Vanilla Crème Brûlée",
+        "emoji": "🍮",
+        "price": 9,
+        "qty": 1
+      },
+      {
+        "id": 9,
+        "name": "Indian Lamb Curry",
+        "emoji": "🍛",
+        "price": 36,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 69,
+      "disc": 0,
+      "service": 3.45,
+      "total": 72.45,
+      "count": 4
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0996078735",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 1811250,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-14T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-14T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-6VKEUA",
+    "user": null,
+    "items": [
+      {
+        "id": 9,
+        "name": "Indian Lamb Curry",
+        "emoji": "🍛",
+        "price": 36,
+        "qty": 1
+      },
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 70,
+      "disc": 0,
+      "service": 3.5,
+      "total": 73.5,
+      "count": 2
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0941739142",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-14T14:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-14T14:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T14:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-6YHFFY",
+    "user": null,
+    "items": [
+      {
+        "id": 8,
+        "name": "Sashimi Selection",
+        "emoji": "🍣",
+        "price": 50,
+        "qty": 2
+      },
+      {
+        "id": 17,
+        "name": "Japanese Matcha",
+        "emoji": "🍵",
+        "price": 8,
+        "qty": 1
+      },
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 132,
+      "disc": 0,
+      "service": 6.6,
+      "total": 138.6,
+      "count": 5
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0934103006",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-01T13:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-01T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-01T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-7AJ2SQ",
+    "user": null,
+    "items": [
+      {
+        "id": 12,
+        "name": "Vanilla Crème Brûlée",
+        "emoji": "🍮",
+        "price": 9,
+        "qty": 1
+      },
+      {
+        "id": 4,
+        "name": "Wagyu A5 Steak",
+        "emoji": "🥩",
+        "price": 125,
+        "qty": 2
+      },
+      {
+        "id": 7,
+        "name": "Peking Duck",
+        "emoji": "🦆",
+        "price": 66,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 391,
+      "disc": 0,
+      "service": 19.55,
+      "total": 410.55,
+      "count": 5
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0927002659",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-07T14:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-07T14:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-07T14:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-7CMLA4",
+    "user": null,
+    "items": [
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 2
+      },
+      {
+        "id": 9,
+        "name": "Indian Lamb Curry",
+        "emoji": "🍛",
+        "price": 36,
+        "qty": 2
+      },
+      {
+        "id": 5,
+        "name": "Butter-Grilled Lobster",
+        "emoji": "🦞",
+        "price": 138,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 234,
+      "disc": 0,
+      "service": 11.7,
+      "total": 245.7,
+      "count": 5
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0995921624",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-01T14:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-01T14:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-01T14:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-7WWSX2",
+    "user": null,
+    "items": [
+      {
+        "id": 11,
+        "name": "Classic Tiramisu",
+        "emoji": "🍰",
+        "price": 10,
+        "qty": 2
+      },
+      {
+        "id": 18,
+        "name": "Tropical Mocktail",
+        "emoji": "🍹",
+        "price": 8,
+        "qty": 2
+      },
+      {
+        "id": 5,
+        "name": "Butter-Grilled Lobster",
+        "emoji": "🦞",
+        "price": 138,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 312,
+      "disc": 0,
+      "service": 15.6,
+      "total": 327.6,
+      "count": 6
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0936617796",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-03T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-03T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-03T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-7X8JSS",
+    "user": null,
+    "items": [
+      {
+        "id": 4,
+        "name": "Wagyu A5 Steak",
+        "emoji": "🥩",
+        "price": 125,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 125,
+      "disc": 0,
+      "service": 6.25,
+      "total": 131.25,
+      "count": 1
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0913589200",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-02T18:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-02T18:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T18:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-84SAEN",
+    "user": null,
+    "items": [
+      {
+        "id": 8,
+        "name": "Sashimi Selection",
+        "emoji": "🍣",
+        "price": 50,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 100,
+      "disc": 0,
+      "service": 5,
+      "total": 105,
+      "count": 2
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0983004948",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-17T12:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-17T12:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-17T12:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-8CT7XP",
+    "user": null,
+    "items": [
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 2
+      },
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 1
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 52,
+      "disc": 5.2,
+      "service": 2.34,
+      "total": 49.14,
+      "count": 3
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0999857177",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-23T11:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-23T11:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T11:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-8JFB9T",
+    "user": null,
+    "items": [
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 2
+      },
+      {
+        "id": 2,
+        "name": "Tiger Prawn Tempura",
+        "emoji": "🍤",
+        "price": 16,
+        "qty": 1
+      },
+      {
+        "id": 13,
+        "name": "Chocolate Lava Cake",
+        "emoji": "🍫",
+        "price": 11,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 51,
+      "disc": 0,
+      "service": 2.55,
+      "total": 53.55,
+      "count": 4
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0997205937",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-22T12:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-22T12:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T12:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-8NC8NS",
+    "user": null,
+    "items": [
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 1
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 34,
+      "disc": 3.4,
+      "service": 1.53,
+      "total": 32.13,
+      "count": 1
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0987753940",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 803250,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-12-01T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-01T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-01T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-8PNQCY",
+    "user": null,
+    "items": [
+      {
+        "id": 12,
+        "name": "Vanilla Crème Brûlée",
+        "emoji": "🍮",
+        "price": 9,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 18,
+      "disc": 0,
+      "service": 0.9,
+      "total": 18.9,
+      "count": 2
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0952057353",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-12T12:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-12T12:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-12T12:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-8ZC7J8",
+    "user": null,
+    "items": [
+      {
+        "id": 7,
+        "name": "Peking Duck",
+        "emoji": "🦆",
+        "price": 66,
+        "qty": 2
+      },
+      {
+        "id": 17,
+        "name": "Japanese Matcha",
+        "emoji": "🍵",
+        "price": 8,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 140,
+      "disc": 0,
+      "service": 7,
+      "total": 147,
+      "count": 3
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0932713981",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-21T16:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-21T16:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-21T16:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-93FDR3",
+    "user": null,
+    "items": [
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 52,
+      "disc": 0,
+      "service": 2.6,
+      "total": 54.6,
+      "count": 2
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0963849959",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 1365000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-28T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-28T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-28T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-94HVF4",
+    "user": null,
+    "items": [
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 1
+      },
+      {
+        "id": 11,
+        "name": "Classic Tiramisu",
+        "emoji": "🍰",
+        "price": 10,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 19,
+      "disc": 0,
+      "service": 0.95,
+      "total": 19.95,
+      "count": 2
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0961018117",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 498750,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-12-05T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-05T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-05T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-98EKJ3",
+    "user": null,
+    "items": [
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 2
+      },
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 70,
+      "disc": 0,
+      "service": 3.5,
+      "total": 73.5,
+      "count": 3
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0968860616",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 1837500,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-27T12:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-27T12:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T12:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-9JV58B",
+    "user": null,
+    "items": [
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 2
+      },
+      {
+        "id": 8,
+        "name": "Sashimi Selection",
+        "emoji": "🍣",
+        "price": 50,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 130,
+      "disc": 0,
+      "service": 6.5,
+      "total": 136.5,
+      "count": 4
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0981720332",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 3412500,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-16T10:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-16T10:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-16T10:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-9UB6HN",
+    "user": null,
+    "items": [
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 18,
+      "disc": 0,
+      "service": 0.9,
+      "total": 18.9,
+      "count": 1
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0958027298",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-05T15:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-05T15:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-05T15:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-A8PQKQ",
+    "user": null,
+    "items": [
+      {
+        "id": 13,
+        "name": "Chocolate Lava Cake",
+        "emoji": "🍫",
+        "price": 11,
+        "qty": 2
+      },
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 2
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 46,
+      "disc": 4.6,
+      "service": 2.07,
+      "total": 43.47,
+      "count": 4
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0949507182",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-11T10:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-11T10:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-11T10:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-AQ3PYV",
+    "user": null,
+    "items": [
+      {
+        "id": 8,
+        "name": "Sashimi Selection",
+        "emoji": "🍣",
+        "price": 50,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 100,
+      "disc": 0,
+      "service": 5,
+      "total": 105,
+      "count": 2
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0929724554",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 2625000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-12-01T13:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-01T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-01T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-AS65KP",
+    "user": null,
+    "items": [
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 36,
+      "disc": 0,
+      "service": 1.8,
+      "total": 37.8,
+      "count": 2
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0919613411",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-08T16:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-08T16:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T16:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-AWWTR7",
+    "user": null,
+    "items": [
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 30,
+      "disc": 0,
+      "service": 1.5,
+      "total": 31.5,
+      "count": 2
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0949654755",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-25T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-25T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-AXB9FV",
+    "user": {
+      "$oid": "6b18546c9e3c229ff6437d47"
+    },
+    "items": [
+      {
+        "id": 2,
+        "name": "Tiger Prawn Tempura",
+        "emoji": "🍤",
+        "price": 16,
+        "qty": 1
+      },
+      {
+        "id": 9,
+        "name": "Indian Lamb Curry",
+        "emoji": "🍛",
+        "price": 36,
+        "qty": 1
+      },
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 1
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 86,
+      "disc": 8.6,
+      "service": 3.87,
+      "total": 81.27,
+      "count": 3
+    },
+    "customer": {
+      "name": "Nguyen Van An",
+      "phone": "0981573782",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-24T12:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-24T12:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T12:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-B33PRV",
+    "user": {
+      "$oid": "6b18546c9e3c229ff6437d47"
+    },
+    "items": [
+      {
+        "id": 4,
+        "name": "Wagyu A5 Steak",
+        "emoji": "🥩",
+        "price": 125,
+        "qty": 1
+      },
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 10,
+        "name": "Miso Glazed Cod",
+        "emoji": "🐟",
+        "price": 72,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 287,
+      "disc": 0,
+      "service": 14.35,
+      "total": 301.35,
+      "count": 4
+    },
+    "customer": {
+      "name": "Nguyen Van An",
+      "phone": "0989284326",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-20T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-20T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-BAJ4ZZ",
+    "user": null,
+    "items": [
+      {
+        "id": 17,
+        "name": "Japanese Matcha",
+        "emoji": "🍵",
+        "price": 8,
+        "qty": 1
+      },
+      {
+        "id": 11,
+        "name": "Classic Tiramisu",
+        "emoji": "🍰",
+        "price": 10,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 28,
+      "disc": 0,
+      "service": 1.4,
+      "total": 29.4,
+      "count": 3
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0980113252",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 735000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-12-01T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-01T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-01T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-BHS9LR",
+    "user": null,
+    "items": [
+      {
+        "id": 11,
+        "name": "Classic Tiramisu",
+        "emoji": "🍰",
+        "price": 10,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 20,
+      "disc": 0,
+      "service": 1,
+      "total": 21,
+      "count": 2
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0999522801",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-23T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-23T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-BHZ5GH",
+    "user": null,
+    "items": [
+      {
+        "id": 10,
+        "name": "Miso Glazed Cod",
+        "emoji": "🐟",
+        "price": 72,
+        "qty": 2
+      },
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 180,
+      "disc": 0,
+      "service": 9,
+      "total": 189,
+      "count": 5
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0949203775",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-23T13:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-23T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-BM2NSB",
+    "user": null,
+    "items": [
+      {
+        "id": 13,
+        "name": "Chocolate Lava Cake",
+        "emoji": "🍫",
+        "price": 11,
+        "qty": 2
+      },
+      {
+        "id": 8,
+        "name": "Sashimi Selection",
+        "emoji": "🍣",
+        "price": 50,
+        "qty": 2
+      },
+      {
+        "id": 5,
+        "name": "Butter-Grilled Lobster",
+        "emoji": "🦞",
+        "price": 138,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 260,
+      "disc": 0,
+      "service": 13,
+      "total": 273,
+      "count": 5
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0995477915",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 6825000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-26T11:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-26T11:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T11:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-BRZ8CT",
+    "user": null,
+    "items": [
+      {
+        "id": 2,
+        "name": "Tiger Prawn Tempura",
+        "emoji": "🍤",
+        "price": 16,
+        "qty": 1
+      },
+      {
+        "id": 7,
+        "name": "Peking Duck",
+        "emoji": "🦆",
+        "price": 66,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 148,
+      "disc": 0,
+      "service": 7.4,
+      "total": 155.4,
+      "count": 3
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0986904426",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 3885000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-12-02T13:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-02T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-CPA2NR",
+    "user": null,
+    "items": [
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 1
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 12,
+      "disc": 1.2,
+      "service": 0.54,
+      "total": 11.34,
+      "count": 1
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0986000851",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-09T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-09T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-09T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-CPQMX4",
+    "user": null,
+    "items": [
+      {
+        "id": 2,
+        "name": "Tiger Prawn Tempura",
+        "emoji": "🍤",
+        "price": 16,
+        "qty": 1
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 16,
+      "disc": 1.6,
+      "service": 0.72,
+      "total": 15.12,
+      "count": 1
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0979479287",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-24T13:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-24T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-DAWJPA",
+    "user": null,
+    "items": [
+      {
+        "id": 9,
+        "name": "Indian Lamb Curry",
+        "emoji": "🍛",
+        "price": 36,
+        "qty": 1
+      },
+      {
+        "id": 7,
+        "name": "Peking Duck",
+        "emoji": "🦆",
+        "price": 66,
+        "qty": 1
+      },
+      {
+        "id": 10,
+        "name": "Miso Glazed Cod",
+        "emoji": "🐟",
+        "price": 72,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 174,
+      "disc": 0,
+      "service": 8.7,
+      "total": 182.7,
+      "count": 3
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0976564390",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 4567500,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-29T12:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-29T12:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-29T12:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-DGVF6T",
+    "user": null,
+    "items": [
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 36,
+      "disc": 0,
+      "service": 1.8,
+      "total": 37.8,
+      "count": 2
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0970713411",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 945000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-14T14:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-14T14:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T14:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-DW3ATN",
+    "user": {
+      "$oid": "6b18546c9e3c229ff6437d47"
+    },
+    "items": [
+      {
+        "id": 10,
+        "name": "Miso Glazed Cod",
+        "emoji": "🐟",
+        "price": 72,
+        "qty": 2
+      },
+      {
+        "id": 7,
+        "name": "Peking Duck",
+        "emoji": "🦆",
+        "price": 66,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 276,
+      "disc": 0,
+      "service": 13.8,
+      "total": 289.8,
+      "count": 4
+    },
+    "customer": {
+      "name": "Nguyen Van An",
+      "phone": "0979719908",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-16T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-16T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-16T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-DXUCTZ",
+    "user": null,
+    "items": [
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 1
+      },
+      {
+        "id": 13,
+        "name": "Chocolate Lava Cake",
+        "emoji": "🍫",
+        "price": 11,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 26,
+      "disc": 0,
+      "service": 1.3,
+      "total": 27.3,
+      "count": 2
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0936638016",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-25T14:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-25T14:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T14:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-E5TNPD",
+    "user": null,
+    "items": [
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 2
+      },
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 2
+      },
+      {
+        "id": 5,
+        "name": "Butter-Grilled Lobster",
+        "emoji": "🦞",
+        "price": 138,
+        "qty": 2
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 342,
+      "disc": 34.2,
+      "service": 15.39,
+      "total": 323.19,
+      "count": 6
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0921653129",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-18T16:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-18T16:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T16:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-EDLW2G",
+    "user": null,
+    "items": [
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 2
+      },
+      {
+        "id": 7,
+        "name": "Peking Duck",
+        "emoji": "🦆",
+        "price": 66,
+        "qty": 1
+      },
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 105,
+      "disc": 0,
+      "service": 5.25,
+      "total": 110.25,
+      "count": 4
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0916645865",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 2756250,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-22T12:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-22T12:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T12:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-EUAADH",
+    "user": null,
+    "items": [
+      {
+        "id": 15,
+        "name": "Bordeaux Red Wine",
+        "emoji": "🍷",
+        "price": 25,
+        "qty": 1
+      },
+      {
+        "id": 11,
+        "name": "Classic Tiramisu",
+        "emoji": "🍰",
+        "price": 10,
+        "qty": 2
+      },
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 2
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 63,
+      "disc": 6.3,
+      "service": 2.84,
+      "total": 59.54,
+      "count": 5
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0989229060",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-20T16:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-20T16:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T16:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-EUU399",
+    "user": null,
+    "items": [
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 2
+      },
+      {
+        "id": 7,
+        "name": "Peking Duck",
+        "emoji": "🦆",
+        "price": 66,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 150,
+      "disc": 0,
+      "service": 7.5,
+      "total": 157.5,
+      "count": 4
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0954341131",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-15T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-15T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-15T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-EWNCQS",
+    "user": null,
+    "items": [
+      {
+        "id": 5,
+        "name": "Butter-Grilled Lobster",
+        "emoji": "🦞",
+        "price": 138,
+        "qty": 1
+      },
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 156,
+      "disc": 0,
+      "service": 7.8,
+      "total": 163.8,
+      "count": 2
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0950417697",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-20T11:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-20T11:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T11:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-F4LSQD",
+    "user": null,
+    "items": [
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 2
+      },
+      {
+        "id": 10,
+        "name": "Miso Glazed Cod",
+        "emoji": "🐟",
+        "price": 72,
+        "qty": 1
+      },
+      {
+        "id": 15,
+        "name": "Bordeaux Red Wine",
+        "emoji": "🍷",
+        "price": 25,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 115,
+      "disc": 0,
+      "service": 5.75,
+      "total": 120.75,
+      "count": 4
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0968727652",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-13T12:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-13T12:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-13T12:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-F6FMXS",
+    "user": null,
+    "items": [
+      {
+        "id": 4,
+        "name": "Wagyu A5 Steak",
+        "emoji": "🥩",
+        "price": 125,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 250,
+      "disc": 0,
+      "service": 12.5,
+      "total": 262.5,
+      "count": 2
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0970028789",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-29T13:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-29T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-29T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-FFYSWZ",
+    "user": null,
+    "items": [
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 2
+      },
+      {
+        "id": 8,
+        "name": "Sashimi Selection",
+        "emoji": "🍣",
+        "price": 50,
+        "qty": 1
+      },
+      {
+        "id": 10,
+        "name": "Miso Glazed Cod",
+        "emoji": "🐟",
+        "price": 72,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 262,
+      "disc": 0,
+      "service": 13.1,
+      "total": 275.1,
+      "count": 5
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0983712267",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 6877500,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-19T13:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-19T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-19T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-G96LLT",
+    "user": null,
+    "items": [
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 2,
+        "name": "Tiger Prawn Tempura",
+        "emoji": "🍤",
+        "price": 16,
+        "qty": 1
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 34,
+      "disc": 3.4,
+      "service": 1.53,
+      "total": 32.13,
+      "count": 2
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0914858481",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-28T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-28T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-28T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-GAG6CP",
+    "user": null,
+    "items": [
+      {
+        "id": 8,
+        "name": "Sashimi Selection",
+        "emoji": "🍣",
+        "price": 50,
+        "qty": 1
+      },
+      {
+        "id": 13,
+        "name": "Chocolate Lava Cake",
+        "emoji": "🍫",
+        "price": 11,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 72,
+      "disc": 0,
+      "service": 3.6,
+      "total": 75.6,
+      "count": 3
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0984238368",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-03T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-03T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-03T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-GB8KDK",
+    "user": null,
+    "items": [
+      {
+        "id": 18,
+        "name": "Tropical Mocktail",
+        "emoji": "🍹",
+        "price": 8,
+        "qty": 1
+      },
+      {
+        "id": 2,
+        "name": "Tiger Prawn Tempura",
+        "emoji": "🍤",
+        "price": 16,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 24,
+      "disc": 0,
+      "service": 1.2,
+      "total": 25.2,
+      "count": 2
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0924050179",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 630000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-14T18:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-14T18:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T18:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-GJ2U2C",
+    "user": {
+      "$oid": "6b18546c9e3c229ff6437d47"
+    },
+    "items": [
+      {
+        "id": 11,
+        "name": "Classic Tiramisu",
+        "emoji": "🍰",
+        "price": 10,
+        "qty": 1
+      },
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 22,
+      "disc": 0,
+      "service": 1.1,
+      "total": 23.1,
+      "count": 2
+    },
+    "customer": {
+      "name": "Nguyen Van An",
+      "phone": "0994823527",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 577500,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-27T10:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-27T10:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T10:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-GXW6DQ",
+    "user": null,
+    "items": [
+      {
+        "id": 11,
+        "name": "Classic Tiramisu",
+        "emoji": "🍰",
+        "price": 10,
+        "qty": 1
+      },
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 62,
+      "disc": 0,
+      "service": 3.1,
+      "total": 65.1,
+      "count": 3
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0967809048",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-26T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-26T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-HDNEPC",
+    "user": null,
+    "items": [
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 2
+      },
+      {
+        "id": 11,
+        "name": "Classic Tiramisu",
+        "emoji": "🍰",
+        "price": 10,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 56,
+      "disc": 0,
+      "service": 2.8,
+      "total": 58.8,
+      "count": 4
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0993158951",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-30T13:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-30T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-30T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-HFRKK5",
+    "user": null,
+    "items": [
+      {
+        "id": 4,
+        "name": "Wagyu A5 Steak",
+        "emoji": "🥩",
+        "price": 125,
+        "qty": 1
+      },
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 211,
+      "disc": 0,
+      "service": 10.55,
+      "total": 221.55,
+      "count": 4
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0932964798",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 5538750,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-21T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-21T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-21T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-HNZS6E",
+    "user": null,
+    "items": [
+      {
+        "id": 12,
+        "name": "Vanilla Crème Brûlée",
+        "emoji": "🍮",
+        "price": 9,
+        "qty": 2
+      },
+      {
+        "id": 17,
+        "name": "Japanese Matcha",
+        "emoji": "🍵",
+        "price": 8,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 26,
+      "disc": 0,
+      "service": 1.3,
+      "total": 27.3,
+      "count": 3
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0980788651",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-03T10:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-03T10:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-03T10:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-HWSAVU",
+    "user": {
+      "$oid": "6b18546c9e3c229ff6437d47"
+    },
+    "items": [
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 36,
+      "disc": 0,
+      "service": 1.8,
+      "total": 37.8,
+      "count": 2
+    },
+    "customer": {
+      "name": "Nguyen Van An",
+      "phone": "0941978238",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 945000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-30T15:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-30T15:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-30T15:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-HZ49BJ",
+    "user": null,
+    "items": [
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 1
+      },
+      {
+        "id": 2,
+        "name": "Tiger Prawn Tempura",
+        "emoji": "🍤",
+        "price": 16,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 66,
+      "disc": 0,
+      "service": 3.3,
+      "total": 69.3,
+      "count": 3
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0956512789",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-19T15:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-19T15:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-19T15:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-JMZTBX",
+    "user": null,
+    "items": [
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 24,
+      "disc": 0,
+      "service": 1.2,
+      "total": 25.2,
+      "count": 2
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0937861416",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-24T10:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-24T10:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T10:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-K8PLRK",
+    "user": null,
+    "items": [
+      {
+        "id": 11,
+        "name": "Classic Tiramisu",
+        "emoji": "🍰",
+        "price": 10,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 10,
+      "disc": 0,
+      "service": 0.5,
+      "total": 10.5,
+      "count": 1
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0965488687",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-14T16:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-14T16:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T16:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-KFGSFY",
+    "user": null,
+    "items": [
+      {
+        "id": 8,
+        "name": "Sashimi Selection",
+        "emoji": "🍣",
+        "price": 50,
+        "qty": 1
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 50,
+      "disc": 5,
+      "service": 2.25,
+      "total": 47.25,
+      "count": 1
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0959147855",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 1181250,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-11T14:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-11T14:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-11T14:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-KHTRQA",
+    "user": null,
+    "items": [
+      {
+        "id": 8,
+        "name": "Sashimi Selection",
+        "emoji": "🍣",
+        "price": 50,
+        "qty": 2
+      },
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 115,
+      "disc": 0,
+      "service": 5.75,
+      "total": 120.75,
+      "count": 3
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0960710338",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-08T13:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-08T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-KJ5RFG",
+    "user": null,
+    "items": [
+      {
+        "id": 7,
+        "name": "Peking Duck",
+        "emoji": "🦆",
+        "price": 66,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 66,
+      "disc": 0,
+      "service": 3.3,
+      "total": 69.3,
+      "count": 1
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0936709313",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 1732500,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-12-02T10:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-02T10:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-02T10:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-KS26VL",
+    "user": null,
+    "items": [
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 2
+      },
+      {
+        "id": 18,
+        "name": "Tropical Mocktail",
+        "emoji": "🍹",
+        "price": 8,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 52,
+      "disc": 0,
+      "service": 2.6,
+      "total": 54.6,
+      "count": 4
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0968414344",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-04T11:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-04T11:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-04T11:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-L3T69F",
+    "user": null,
+    "items": [
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 2
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 24,
+      "disc": 2.4,
+      "service": 1.08,
+      "total": 22.68,
+      "count": 2
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0918454194",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-27T10:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-27T10:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T10:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-LCTFNA",
+    "user": null,
+    "items": [
+      {
+        "id": 9,
+        "name": "Indian Lamb Curry",
+        "emoji": "🍛",
+        "price": 36,
+        "qty": 1
+      },
+      {
+        "id": 5,
+        "name": "Butter-Grilled Lobster",
+        "emoji": "🦞",
+        "price": 138,
+        "qty": 2
+      },
+      {
+        "id": 4,
+        "name": "Wagyu A5 Steak",
+        "emoji": "🥩",
+        "price": 125,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 437,
+      "disc": 0,
+      "service": 21.85,
+      "total": 458.85,
+      "count": 4
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0983989605",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-20T12:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-20T12:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T12:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-LJB5ML",
+    "user": null,
+    "items": [
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 27,
+      "disc": 0,
+      "service": 1.35,
+      "total": 28.35,
+      "count": 2
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0978244687",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 708750,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-21T18:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-21T18:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-21T18:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-LQXAR7",
+    "user": null,
+    "items": [
+      {
+        "id": 2,
+        "name": "Tiger Prawn Tempura",
+        "emoji": "🍤",
+        "price": 16,
+        "qty": 1
+      },
+      {
+        "id": 10,
+        "name": "Miso Glazed Cod",
+        "emoji": "🐟",
+        "price": 72,
+        "qty": 1
+      },
+      {
+        "id": 11,
+        "name": "Classic Tiramisu",
+        "emoji": "🍰",
+        "price": 10,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 98,
+      "disc": 0,
+      "service": 4.9,
+      "total": 102.9,
+      "count": 3
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0955816928",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-15T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-15T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-15T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-M4K54U",
+    "user": null,
+    "items": [
+      {
+        "id": 12,
+        "name": "Vanilla Crème Brûlée",
+        "emoji": "🍮",
+        "price": 9,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 9,
+      "disc": 0,
+      "service": 0.45,
+      "total": 9.45,
+      "count": 1
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0928203000",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-25T15:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-25T15:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T15:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-M4MCTD",
+    "user": null,
+    "items": [
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 2
+      },
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 1
+      },
+      {
+        "id": 7,
+        "name": "Peking Duck",
+        "emoji": "🦆",
+        "price": 66,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 171,
+      "disc": 0,
+      "service": 8.55,
+      "total": 179.55,
+      "count": 5
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0993553188",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 4488750,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-12-01T16:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-01T16:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-01T16:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-M62B5U",
+    "user": null,
+    "items": [
+      {
+        "id": 11,
+        "name": "Classic Tiramisu",
+        "emoji": "🍰",
+        "price": 10,
+        "qty": 2
+      },
+      {
+        "id": 8,
+        "name": "Sashimi Selection",
+        "emoji": "🍣",
+        "price": 50,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 70,
+      "disc": 0,
+      "service": 3.5,
+      "total": 73.5,
+      "count": 3
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0935529035",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-22T11:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-22T11:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T11:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-MCGDH2",
+    "user": null,
+    "items": [
+      {
+        "id": 18,
+        "name": "Tropical Mocktail",
+        "emoji": "🍹",
+        "price": 8,
+        "qty": 1
+      },
+      {
+        "id": 13,
+        "name": "Chocolate Lava Cake",
+        "emoji": "🍫",
+        "price": 11,
+        "qty": 2
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 30,
+      "disc": 3,
+      "service": 1.35,
+      "total": 28.35,
+      "count": 3
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0971094224",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 708750,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-30T18:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-30T18:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-30T18:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-MNPN3P",
+    "user": null,
+    "items": [
+      {
+        "id": 4,
+        "name": "Wagyu A5 Steak",
+        "emoji": "🥩",
+        "price": 125,
+        "qty": 2
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 250,
+      "disc": 25,
+      "service": 11.25,
+      "total": 236.25,
+      "count": 2
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0930205201",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 5906250,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-30T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-30T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-30T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-NM66KH",
+    "user": null,
+    "items": [
+      {
+        "id": 11,
+        "name": "Classic Tiramisu",
+        "emoji": "🍰",
+        "price": 10,
+        "qty": 2
+      },
+      {
+        "id": 17,
+        "name": "Japanese Matcha",
+        "emoji": "🍵",
+        "price": 8,
+        "qty": 1
+      },
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 1
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 37,
+      "disc": 3.7,
+      "service": 1.67,
+      "total": 34.96,
+      "count": 4
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0948564633",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 874125,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-17T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-17T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-17T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-NT8KXV",
+    "user": null,
+    "items": [
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 2
+      },
+      {
+        "id": 18,
+        "name": "Tropical Mocktail",
+        "emoji": "🍹",
+        "price": 8,
+        "qty": 2
+      },
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 70,
+      "disc": 0,
+      "service": 3.5,
+      "total": 73.5,
+      "count": 6
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0945182695",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-21T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-21T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-21T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-NUXSWL",
+    "user": null,
+    "items": [
+      {
+        "id": 4,
+        "name": "Wagyu A5 Steak",
+        "emoji": "🥩",
+        "price": 125,
+        "qty": 1
+      },
+      {
+        "id": 7,
+        "name": "Peking Duck",
+        "emoji": "🦆",
+        "price": 66,
+        "qty": 2
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 257,
+      "disc": 25.7,
+      "service": 11.57,
+      "total": 242.87,
+      "count": 3
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0921258885",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-17T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-17T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-17T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-P26WBD",
+    "user": null,
+    "items": [
+      {
+        "id": 5,
+        "name": "Butter-Grilled Lobster",
+        "emoji": "🦞",
+        "price": 138,
+        "qty": 1
+      },
+      {
+        "id": 12,
+        "name": "Vanilla Crème Brûlée",
+        "emoji": "🍮",
+        "price": 9,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 147,
+      "disc": 0,
+      "service": 7.35,
+      "total": 154.35,
+      "count": 2
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0979923776",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 3858750,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-19T14:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-19T14:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-19T14:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-PAWVYQ",
+    "user": {
+      "$oid": "6b18546c9e3c229ff6437d47"
+    },
+    "items": [
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 13,
+        "name": "Chocolate Lava Cake",
+        "emoji": "🍫",
+        "price": 11,
+        "qty": 1
+      },
+      {
+        "id": 8,
+        "name": "Sashimi Selection",
+        "emoji": "🍣",
+        "price": 50,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 79,
+      "disc": 0,
+      "service": 3.95,
+      "total": 82.95,
+      "count": 3
+    },
+    "customer": {
+      "name": "Nguyen Van An",
+      "phone": "0931413361",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-28T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-28T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-28T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-PLQRVT",
+    "user": {
+      "$oid": "6b18546c9e3c229ff6437d47"
+    },
+    "items": [
+      {
+        "id": 2,
+        "name": "Tiger Prawn Tempura",
+        "emoji": "🍤",
+        "price": 16,
+        "qty": 1
+      },
+      {
+        "id": 15,
+        "name": "Bordeaux Red Wine",
+        "emoji": "🍷",
+        "price": 25,
+        "qty": 1
+      },
+      {
+        "id": 4,
+        "name": "Wagyu A5 Steak",
+        "emoji": "🥩",
+        "price": 125,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 291,
+      "disc": 0,
+      "service": 14.55,
+      "total": 305.55,
+      "count": 4
+    },
+    "customer": {
+      "name": "Nguyen Van An",
+      "phone": "0968145671",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-15T13:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-15T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-15T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-PMN76P",
+    "user": null,
+    "items": [
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 1
+      },
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 30,
+      "disc": 0,
+      "service": 1.5,
+      "total": 31.5,
+      "count": 2
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0915948279",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 787500,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-12-04T10:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-04T10:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-04T10:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-QBQPCY",
+    "user": null,
+    "items": [
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 1
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 33,
+      "disc": 3.3,
+      "service": 1.49,
+      "total": 31.19,
+      "count": 2
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0999713086",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 779625,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-27T15:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-27T15:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T15:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-QZ69CT",
+    "user": null,
+    "items": [
+      {
+        "id": 17,
+        "name": "Japanese Matcha",
+        "emoji": "🍵",
+        "price": 8,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 16,
+      "disc": 0,
+      "service": 0.8,
+      "total": 16.8,
+      "count": 2
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0963789742",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 420000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-12-04T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-04T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-04T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-QZKGGY",
+    "user": null,
+    "items": [
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 36,
+      "disc": 0,
+      "service": 1.8,
+      "total": 37.8,
+      "count": 2
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0933468519",
+      "address": "88 Nguyen Trai, District 5, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 945000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-16T16:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-16T16:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-16T16:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-RFLT7F",
+    "user": null,
+    "items": [
+      {
+        "id": 9,
+        "name": "Indian Lamb Curry",
+        "emoji": "🍛",
+        "price": 36,
+        "qty": 2
+      },
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 81,
+      "disc": 0,
+      "service": 4.05,
+      "total": 85.05,
+      "count": 3
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0969826223",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 2126250,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-18T11:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-18T11:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T11:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-RTYAS3",
+    "user": null,
+    "items": [
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 5,
+        "name": "Butter-Grilled Lobster",
+        "emoji": "🦞",
+        "price": 138,
+        "qty": 2
+      },
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 306,
+      "disc": 0,
+      "service": 15.3,
+      "total": 321.3,
+      "count": 4
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0957982536",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 8032500,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-26T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-26T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-RUTD8B",
+    "user": null,
+    "items": [
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 1
+      },
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 1
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 21,
+      "disc": 2.1,
+      "service": 0.95,
+      "total": 19.85,
+      "count": 2
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0993476385",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 496125,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-19T10:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-19T10:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-19T10:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-S3MKYJ",
+    "user": null,
+    "items": [
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 2
+      },
+      {
+        "id": 18,
+        "name": "Tropical Mocktail",
+        "emoji": "🍹",
+        "price": 8,
+        "qty": 1
+      },
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 2
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 56,
+      "disc": 5.6,
+      "service": 2.52,
+      "total": 52.92,
+      "count": 5
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0930511040",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 1323000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-12-03T11:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-03T11:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-03T11:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-SNQCMR",
+    "user": null,
+    "items": [
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 2
+      },
+      {
+        "id": 10,
+        "name": "Miso Glazed Cod",
+        "emoji": "🐟",
+        "price": 72,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 90,
+      "disc": 0,
+      "service": 4.5,
+      "total": 94.5,
+      "count": 3
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0967685055",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 2362500,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-10T10:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-10T10:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-10T10:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-SRXY97",
+    "user": null,
+    "items": [
+      {
+        "id": 5,
+        "name": "Butter-Grilled Lobster",
+        "emoji": "🦞",
+        "price": 138,
+        "qty": 2
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 276,
+      "disc": 27.6,
+      "service": 12.42,
+      "total": 260.82,
+      "count": 2
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0978355958",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 6520500,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-18T16:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-18T16:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T16:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-TUGWHF",
+    "user": null,
+    "items": [
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 1
+      },
+      {
+        "id": 10,
+        "name": "Miso Glazed Cod",
+        "emoji": "🐟",
+        "price": 72,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 153,
+      "disc": 0,
+      "service": 7.65,
+      "total": 160.65,
+      "count": 3
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0927071871",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-06T13:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-06T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-06T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-UJNWAC",
+    "user": null,
+    "items": [
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 13,
+        "name": "Chocolate Lava Cake",
+        "emoji": "🍫",
+        "price": 11,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 29,
+      "disc": 0,
+      "service": 1.45,
+      "total": 30.45,
+      "count": 2
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0936326946",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 761250,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-13T15:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-13T15:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-13T15:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-US8ZB4",
+    "user": null,
+    "items": [
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 18,
+      "disc": 0,
+      "service": 0.9,
+      "total": 18.9,
+      "count": 1
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0911108589",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-10T14:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-10T14:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-10T14:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-W7SA2X",
+    "user": null,
+    "items": [
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 2
+      },
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 70,
+      "disc": 0,
+      "service": 3.5,
+      "total": 73.5,
+      "count": 3
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0981500027",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-14T12:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-14T12:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T12:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-WC5JD7",
+    "user": {
+      "$oid": "6b18546c9e3c229ff6437d47"
+    },
+    "items": [
+      {
+        "id": 13,
+        "name": "Chocolate Lava Cake",
+        "emoji": "🍫",
+        "price": 11,
+        "qty": 1
+      },
+      {
+        "id": 17,
+        "name": "Japanese Matcha",
+        "emoji": "🍵",
+        "price": 8,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 19,
+      "disc": 0,
+      "service": 0.95,
+      "total": 19.95,
+      "count": 2
+    },
+    "customer": {
+      "name": "Nguyen Van An",
+      "phone": "0946028534",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-13T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-13T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-13T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-WTE3JJ",
+    "user": null,
+    "items": [
+      {
+        "id": 8,
+        "name": "Sashimi Selection",
+        "emoji": "🍣",
+        "price": 50,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 50,
+      "disc": 0,
+      "service": 2.5,
+      "total": 52.5,
+      "count": 1
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0948934300",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-25T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-25T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-WTNX6Z",
+    "user": null,
+    "items": [
+      {
+        "id": 18,
+        "name": "Tropical Mocktail",
+        "emoji": "🍹",
+        "price": 8,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 8,
+      "disc": 0,
+      "service": 0.4,
+      "total": 8.4,
+      "count": 1
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0930775978",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-12-07T17:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-07T17:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-07T17:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-X2T9HV",
+    "user": null,
+    "items": [
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 2
+      },
+      {
+        "id": 14,
+        "name": "Strawberry Panna Cotta",
+        "emoji": "🍓",
+        "price": 9,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 48,
+      "disc": 0,
+      "service": 2.4,
+      "total": 50.4,
+      "count": 4
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0996521102",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-24T15:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-24T15:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T15:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-X4WQ3P",
+    "user": null,
+    "items": [
+      {
+        "id": 17,
+        "name": "Japanese Matcha",
+        "emoji": "🍵",
+        "price": 8,
+        "qty": 2
+      },
+      {
+        "id": 10,
+        "name": "Miso Glazed Cod",
+        "emoji": "🐟",
+        "price": 72,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 160,
+      "disc": 0,
+      "service": 8,
+      "total": 168,
+      "count": 4
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0995440252",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 1,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 4200000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-12-08T13:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-08T13:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T13:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-X7SVAQ",
+    "user": {
+      "$oid": "6b18546c9e3c229ff6437d47"
+    },
+    "items": [
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 2
+      },
+      {
+        "id": 0,
+        "name": "Baked Oysters Parmesan",
+        "emoji": "🦪",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 2,
+        "name": "Tiger Prawn Tempura",
+        "emoji": "🍤",
+        "price": 16,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 64,
+      "disc": 0,
+      "service": 3.2,
+      "total": 67.2,
+      "count": 4
+    },
+    "customer": {
+      "name": "Nguyen Van An",
+      "phone": "0998523910",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-12T11:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-12T11:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-12T11:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-X9APSL",
+    "user": null,
+    "items": [
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 2
+      },
+      {
+        "id": 5,
+        "name": "Butter-Grilled Lobster",
+        "emoji": "🦞",
+        "price": 138,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 344,
+      "disc": 0,
+      "service": 17.2,
+      "total": 361.2,
+      "count": 4
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0915821872",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-20T10:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-20T10:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T10:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-XDWK89",
+    "user": null,
+    "items": [
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 1
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 15,
+      "disc": 0,
+      "service": 0.75,
+      "total": 15.75,
+      "count": 1
+    },
+    "customer": {
+      "name": "Le Hoang Cuong",
+      "phone": "0999363833",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-27T16:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-27T16:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T16:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-XSZ8UW",
+    "user": null,
+    "items": [
+      {
+        "id": 4,
+        "name": "Wagyu A5 Steak",
+        "emoji": "🥩",
+        "price": 125,
+        "qty": 1
+      },
+      {
+        "id": 16,
+        "name": "Aurelia Cocktail",
+        "emoji": "🍸",
+        "price": 18,
+        "qty": 1
+      },
+      {
+        "id": 6,
+        "name": "Black Truffle Spaghetti",
+        "emoji": "🍝",
+        "price": 34,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 211,
+      "disc": 0,
+      "service": 10.55,
+      "total": 221.55,
+      "count": 4
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0969158013",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-26T15:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-26T15:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T15:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-YDQ94Z",
+    "user": null,
+    "items": [
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 1
+      },
+      {
+        "id": 2,
+        "name": "Tiger Prawn Tempura",
+        "emoji": "🍤",
+        "price": 16,
+        "qty": 1
+      },
+      {
+        "id": 10,
+        "name": "Miso Glazed Cod",
+        "emoji": "🐟",
+        "price": 72,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 175,
+      "disc": 0,
+      "service": 8.75,
+      "total": 183.75,
+      "count": 4
+    },
+    "customer": {
+      "name": "Pham Minh Duc",
+      "phone": "0958692272",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 4593750,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-12-06T16:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-06T16:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-06T16:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-YKRDAL",
+    "user": null,
+    "items": [
+      {
+        "id": 15,
+        "name": "Bordeaux Red Wine",
+        "emoji": "🍷",
+        "price": 25,
+        "qty": 2
+      },
+      {
+        "id": 13,
+        "name": "Chocolate Lava Cake",
+        "emoji": "🍫",
+        "price": 11,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 72,
+      "disc": 0,
+      "service": 3.6,
+      "total": 75.6,
+      "count": 4
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0963344615",
+      "address": "9 Thao Dien, Thu Duc, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-23T19:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-23T19:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T19:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-ZB3Q6H",
+    "user": null,
+    "items": [
+      {
+        "id": 5,
+        "name": "Butter-Grilled Lobster",
+        "emoji": "🦞",
+        "price": 138,
+        "qty": 2
+      },
+      {
+        "id": 7,
+        "name": "Peking Duck",
+        "emoji": "🦆",
+        "price": 66,
+        "qty": 2
+      },
+      {
+        "id": 3,
+        "name": "Steamed Prawn Dumplings",
+        "emoji": "🥟",
+        "price": 12,
+        "qty": 2
+      }
+    ],
+    "promo": null,
+    "totals": {
+      "sub": 432,
+      "disc": 0,
+      "service": 21.6,
+      "total": 453.6,
+      "count": 6
+    },
+    "customer": {
+      "name": "Vo Thu Ha",
+      "phone": "0991049007",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 11340000,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-11-09T14:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-09T14:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-09T14:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-ZJ9V8F",
+    "user": null,
+    "items": [
+      {
+        "id": 15,
+        "name": "Bordeaux Red Wine",
+        "emoji": "🍷",
+        "price": 25,
+        "qty": 1
+      },
+      {
+        "id": 11,
+        "name": "Classic Tiramisu",
+        "emoji": "🍰",
+        "price": 10,
+        "qty": 2
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 45,
+      "disc": 4.5,
+      "service": 2.03,
+      "total": 42.53,
+      "count": 3
+    },
+    "customer": {
+      "name": "Dang Quoc Huy",
+      "phone": "0977227720",
+      "address": "45 Pasteur, District 3, Ho Chi Minh City",
+      "note": "",
+      "pay": "vnpay"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "amountVnd": 1063125,
+      "bankCode": "NCB",
+      "paidAt": {
+        "$date": "2026-12-03T12:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-12-03T12:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-03T12:03:08.036Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": "AU-ZNXD5N",
+    "user": null,
+    "items": [
+      {
+        "id": 18,
+        "name": "Tropical Mocktail",
+        "emoji": "🍹",
+        "price": 8,
+        "qty": 2
+      },
+      {
+        "id": 1,
+        "name": "Smoked Salmon Salad",
+        "emoji": "🥗",
+        "price": 15,
+        "qty": 1
+      }
+    ],
+    "promo": "AURELIA10",
+    "totals": {
+      "sub": 31,
+      "disc": 3.1,
+      "service": 1.4,
+      "total": 29.3,
+      "count": 3
+    },
+    "customer": {
+      "name": "Tran Thi Binh",
+      "phone": "0958601511",
+      "address": "12 Le Loi, District 1, Ho Chi Minh City",
+      "note": "",
+      "pay": "cod"
+    },
+    "status": 3,
+    "payment": {
+      "status": "paid",
+      "paidAt": {
+        "$date": "2026-11-30T18:03:08.036Z"
+      }
+    },
+    "createdAt": {
+      "$date": "2026-11-30T18:03:08.036Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-30T18:03:08.036Z"
+    },
+    "__v": 0
+  }
+]

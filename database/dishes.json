@@ -1,0 +1,344 @@
+[
+  {
+    "_id": 0,
+    "category": "Starters",
+    "emoji": "🦪",
+    "name": "Baked Oysters Parmesan",
+    "desc": "Fresh oysters baked with garlic butter and parmesan",
+    "price": 18,
+    "signature": false,
+    "available": true,
+    "sort": 0,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.817Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.817Z"
+    }
+  },
+  {
+    "_id": 1,
+    "category": "Starters",
+    "emoji": "🥗",
+    "name": "Smoked Salmon Salad",
+    "desc": "Micro greens, passion fruit dressing",
+    "price": 15,
+    "signature": false,
+    "available": true,
+    "sort": 1,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.817Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.817Z"
+    }
+  },
+  {
+    "_id": 2,
+    "category": "Starters",
+    "emoji": "🍤",
+    "name": "Tiger Prawn Tempura",
+    "desc": "Crisp, served with wasabi mayo",
+    "price": 16,
+    "signature": false,
+    "available": true,
+    "sort": 2,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.817Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.817Z"
+    }
+  },
+  {
+    "_id": 3,
+    "category": "Starters",
+    "emoji": "🥟",
+    "name": "Steamed Prawn Dumplings",
+    "desc": "Translucent wrapper, fresh prawn filling",
+    "price": 12,
+    "signature": false,
+    "available": true,
+    "sort": 3,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.817Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.817Z"
+    }
+  },
+  {
+    "_id": 4,
+    "category": "Mains",
+    "emoji": "🥩",
+    "name": "Wagyu A5 Steak",
+    "desc": "Pan-seared, with truffle mashed potato",
+    "price": 125,
+    "signature": true,
+    "available": true,
+    "sort": 4,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    }
+  },
+  {
+    "_id": 5,
+    "category": "Mains",
+    "emoji": "🦞",
+    "name": "Butter-Grilled Lobster",
+    "desc": "Canadian lobster with garlic butter",
+    "price": 138,
+    "signature": true,
+    "available": true,
+    "sort": 5,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    }
+  },
+  {
+    "_id": 6,
+    "category": "Mains",
+    "emoji": "🍝",
+    "name": "Black Truffle Spaghetti",
+    "desc": "Fresh pasta in black truffle cream",
+    "price": 34,
+    "signature": true,
+    "available": true,
+    "sort": 6,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    }
+  },
+  {
+    "_id": 7,
+    "category": "Mains",
+    "emoji": "🦆",
+    "name": "Peking Duck",
+    "desc": "Crisp skin, pancakes and hoisin",
+    "price": 66,
+    "signature": false,
+    "available": true,
+    "sort": 7,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    }
+  },
+  {
+    "_id": 8,
+    "category": "Mains",
+    "emoji": "🍣",
+    "name": "Sashimi Selection",
+    "desc": "Salmon, tuna and scallop, served fresh",
+    "price": 50,
+    "signature": false,
+    "available": true,
+    "sort": 8,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    }
+  },
+  {
+    "_id": 9,
+    "category": "Mains",
+    "emoji": "🍛",
+    "name": "Indian Lamb Curry",
+    "desc": "Slow-braised 6 hours in masala",
+    "price": 36,
+    "signature": false,
+    "available": true,
+    "sort": 9,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    }
+  },
+  {
+    "_id": 10,
+    "category": "Mains",
+    "emoji": "🐟",
+    "name": "Miso Glazed Cod",
+    "desc": "Alaskan cod marinated in miso",
+    "price": 72,
+    "signature": false,
+    "available": true,
+    "sort": 10,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    }
+  },
+  {
+    "_id": 11,
+    "category": "Desserts",
+    "emoji": "🍰",
+    "name": "Classic Tiramisu",
+    "desc": "Mascarpone, espresso, cocoa",
+    "price": 10,
+    "signature": true,
+    "available": true,
+    "sort": 11,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    }
+  },
+  {
+    "_id": 12,
+    "category": "Desserts",
+    "emoji": "🍮",
+    "name": "Vanilla Crème Brûlée",
+    "desc": "Crisp caramel, silky custard",
+    "price": 9,
+    "signature": false,
+    "available": true,
+    "sort": 12,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    }
+  },
+  {
+    "_id": 13,
+    "category": "Desserts",
+    "emoji": "🍫",
+    "name": "Chocolate Lava Cake",
+    "desc": "Belgian chocolate with vanilla ice cream",
+    "price": 11,
+    "signature": false,
+    "available": true,
+    "sort": 13,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    }
+  },
+  {
+    "_id": 14,
+    "category": "Desserts",
+    "emoji": "🍓",
+    "name": "Strawberry Panna Cotta",
+    "desc": "Italian cream, strawberry coulis",
+    "price": 9,
+    "signature": false,
+    "available": true,
+    "sort": 14,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    }
+  },
+  {
+    "_id": 15,
+    "category": "Drinks",
+    "emoji": "🍷",
+    "name": "Bordeaux Red Wine",
+    "desc": "150 ml glass, notes of ripe plum",
+    "price": 25,
+    "signature": false,
+    "available": true,
+    "sort": 15,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    }
+  },
+  {
+    "_id": 16,
+    "category": "Drinks",
+    "emoji": "🍸",
+    "name": "Aurelia Cocktail",
+    "desc": "Signature gin, lychee, rose",
+    "price": 18,
+    "signature": true,
+    "available": true,
+    "sort": 16,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    }
+  },
+  {
+    "_id": 17,
+    "category": "Drinks",
+    "emoji": "🍵",
+    "name": "Japanese Matcha",
+    "desc": "Hand-whisked Uji matcha",
+    "price": 8,
+    "signature": false,
+    "available": true,
+    "sort": 17,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    }
+  },
+  {
+    "_id": 18,
+    "category": "Drinks",
+    "emoji": "🍹",
+    "name": "Tropical Mocktail",
+    "desc": "Passion fruit, mango, mint",
+    "price": 8,
+    "signature": false,
+    "available": true,
+    "sort": 18,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:07.819Z"
+    }
+  }
+]

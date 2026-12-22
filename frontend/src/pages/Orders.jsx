@@ -1,15 +1,30 @@
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { errMsg } from '../api/client'
 import { STEPS, useOrders } from '../store/orderStore'
 import { fm } from '../utils/money'
 
 export default function Orders() {
   const orders = useOrders((s) => s.orders)
+  const [state, setState] = useState({ loading: true, error: '' })
+
+  useEffect(() => {
+    useOrders
+      .getState()
+      .loadList()
+      .then(
+        () => setState({ loading: false, error: '' }),
+        (e) => setState({ loading: false, error: errMsg(e) })
+      )
+  }, [])
   return (
     <section className="mx-auto max-w-3xl px-5 py-16">
       <h1 className="mb-8 font-serif text-4xl">
         My <span className="text-gold">orders</span>
       </h1>
-      {orders.length === 0 && <p className="text-muted">No orders yet.</p>}
+      {state.loading && <p className="text-muted">Loading orders…</p>}
+      {state.error && <p className="text-red-400">{state.error}</p>}
+      {!state.loading && !state.error && orders.length === 0 && <p className="text-muted">No orders yet.</p>}
       <div className="space-y-4">
         {orders.map((o) => (
           <Link

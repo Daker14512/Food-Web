@@ -1,0 +1,53 @@
+[
+  {
+    "_id": {
+      "$oid": "6b18546c9e3c229ff6437d48"
+    },
+    "name": "Tran Thi Binh",
+    "email": "binh@example.com",
+    "topic": "Private event",
+    "message": "Can we book the whole upper floor for a birthday dinner of 30 guests next month?",
+    "read": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:08.125Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:08.125Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b18546c9e3c229ff6437d49"
+    },
+    "name": "Le Hoang Cuong",
+    "email": "cuong@example.com",
+    "topic": "Feedback",
+    "message": "The wagyu was perfect. Thank you for the lovely evening!",
+    "read": true,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:08.125Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:08.125Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b18546c9e3c229ff6437d4a"
+    },
+    "name": "Vo Thu Ha",
+    "email": "ha@example.com",
+    "topic": "General inquiry",
+    "message": "Do you have vegetarian options on the tasting menu?",
+    "read": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-12-08T19:03:08.125Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-08T19:03:08.125Z"
+    }
+  }
+]

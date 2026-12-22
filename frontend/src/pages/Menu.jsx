@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import MenuBook from '../components/MenuBook'
 import Reveal from '../components/Reveal'
-import { dishes } from '../data/dishes'
+import { useMenu } from '../store/menuStore'
 
 const TOTAL = 4
 const spreadOf = { Starters: 1, Mains: 2, Desserts: 3, Drinks: 3 }
@@ -17,6 +17,7 @@ export default function Menu() {
   const [n, setN] = useState(0)
   const [q, setQ] = useState('')
   const [hl, setHl] = useState(null)
+  const dishes = useMenu((s) => s.dishes)
 
   const results = q.trim()
     ? dishes.filter((d) => (d.name + d.desc).toLowerCase().includes(q.toLowerCase())).slice(0, 5)

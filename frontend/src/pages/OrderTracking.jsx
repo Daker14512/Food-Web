@@ -1,25 +1,61 @@
-import { useEffect } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { useEffect, useState } from 'react'
+import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { STEPS, useOrders } from '../store/orderStore'
 import OrderSummary from '../components/OrderSummary'
+import { errMsg } from '../api/client'
+import { watchOrder } from '../api/socket'
+import { payWithVnpay } from '../api/payments'
+
+const PAY_LABEL = { paid: 'Paid', pending: 'Waiting for payment', failed: 'Payment failed', unpaid: 'Pay on delivery' }
 
 export default function OrderTracking() {
   const { id } = useParams()
   const order = useOrders((s) => s.orders.find((o) => o.id === id))
-  const advance = useOrders((s) => s.advance)
   const status = order?.status
+  const done = status >= 3
+  const [error, setError] = useState('')
+  const [live, setLive] = useState(false)
+  const [params] = useSearchParams()
+  const payResult = params.get('payment')
+  const [paying, setPaying] = useState(false)
 
-  // Giả lập trạng thái đơn. Khi có backend sẽ thay bằng Socket.IO
+  const pay = async () => {
+    setPaying(true)
+    try {
+      await payWithVnpay(id)
+    } catch (e) {
+      setError(errMsg(e))
+      setPaying(false)
+    }
+  }
+
+  // Tải đơn qua API một lần (để hiện nhanh và báo lỗi rõ), rồi nhận trạng thái mới qua Socket.IO
   useEffect(() => {
-    if (status === undefined || status >= 3) return
-    const timer = setInterval(() => advance(id), 3500)
-    return () => clearInterval(timer)
-  }, [id, status, advance])
+    const { fetchOne } = useOrders.getState()
+    fetchOne(id).then(() => setError(''), (e) => setError(errMsg(e)))
+  }, [id])
+
+  useEffect(() => {
+    if (done) return
+    const { upsert } = useOrders.getState()
+    const stop = watchOrder(id, {
+      onOrder: (o) => {
+        upsert(o)
+        setError('')
+      },
+      onError: setError,
+      onConnection: setLive,
+    })
+    return () => {
+      stop()
+      setLive(false)
+    }
+  }, [id, done])
 
   if (!order) {
     return (
       <section className="px-5 py-28 text-center">
-        <p className="text-muted">Order not found.</p>
+        <p className="text-muted">{error || 'Loading order…'}</p>
         <Link to="/orders" className="mt-4 inline-block text-gold underline">Back to orders</Link>
       </section>
     )
@@ -34,7 +70,25 @@ export default function OrderTracking() {
           <p className="mt-1 text-sm text-muted">
             {order.totals.count} item{order.totals.count > 1 ? 's' : ''} · {order.customer.address}
           </p>
+          {!done && (
+            <p className="mt-3 inline-flex items-center gap-2 text-xs text-muted" aria-live="polite">
+              <span className={`h-2 w-2 rounded-full ${live ? 'animate-pulse bg-gold' : 'bg-line'}`} />
+              {live ? 'Live updates on' : 'Reconnecting…'}
+            </p>
+          )}
         </div>
+
+        {payResult === 'success' && order.payment?.status === 'paid' && (
+          <p className="mt-6 rounded-xl border border-gold/60 bg-gold/10 p-3 text-center text-sm text-gold">
+            Payment received. Thank you!
+          </p>
+        )}
+        {payResult === 'failed' && order.payment?.status !== 'paid' && (
+          <p className="mt-6 rounded-xl border border-red-400/60 bg-red-400/10 p-3 text-center text-sm text-red-300">
+            The payment was not completed. You can try again below.
+          </p>
+        )}
+        {error && order && <p className="mt-4 text-center text-sm text-red-400">{error}</p>}
 
         <ul className="my-8 space-y-1">
           {STEPS.map((s, i) => (
@@ -53,8 +107,23 @@ export default function OrderTracking() {
           <OrderSummary t={order.totals} promo={order.promo} />
         </div>
         <p className="mt-4 text-center text-xs text-muted">
-          Payment: {order.customer.pay === 'cod' ? 'Cash on delivery' : 'VNPay'}
+          Payment: {order.customer.pay === 'cod' ? 'Cash on delivery' : 'VNPay'} ·{' '}
+          <span className={order.payment?.status === 'paid' ? 'text-gold' : ''}>
+            {PAY_LABEL[order.payment?.status] || 'Pay on delivery'}
+          </span>
         </p>
+        {order.customer.pay === 'vnpay' && order.payment?.status !== 'paid' && (
+          <div className="mt-4 text-center">
+            <p className="mb-3 text-xs text-muted">The kitchen starts preparing once the payment is received.</p>
+            <button
+              onClick={pay}
+              disabled={paying}
+              className="rounded-full bg-gradient-to-br from-gold to-[#a67c34] px-8 py-3 font-medium text-[#1a1208] disabled:opacity-60"
+            >
+              {paying ? 'Opening VNPay…' : 'Pay with VNPay'}
+            </button>
+          </div>
+        )}
       </div>
       <div className="mt-6 text-center">
         <Link to="/orders" className="text-gold underline">All my orders</Link>

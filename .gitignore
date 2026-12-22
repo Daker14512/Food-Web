@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+*.log
+
+# dữ liệu tạm
+.tmp/

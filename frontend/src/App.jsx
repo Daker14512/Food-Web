@@ -1,3 +1,4 @@
+import { lazy } from 'react'
 import { Routes, Route } from 'react-router-dom'
 import MainLayout from './layouts/MainLayout'
 import Placeholder from './pages/Placeholder'
@@ -10,6 +11,14 @@ import OrderTracking from './pages/OrderTracking'
 import Reservation from './pages/Reservation'
 import Contact from './pages/Contact'
 import Login from './pages/Login'
+import AdminLayout from './pages/admin/AdminLayout'
+
+// Trang admin tải riêng để khách không phải tải recharts
+const Dashboard = lazy(() => import('./pages/admin/Dashboard'))
+const AdminOrders = lazy(() => import('./pages/admin/AdminOrders'))
+const AdminReservations = lazy(() => import('./pages/admin/AdminReservations'))
+const AdminMenu = lazy(() => import('./pages/admin/AdminMenu'))
+const AdminMessages = lazy(() => import('./pages/admin/AdminMessages'))
 
 export default function App() {
   return (
@@ -24,6 +33,13 @@ export default function App() {
         <Route path="/reservation" element={<Reservation />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/login" element={<Login />} />
+        <Route path="/admin" element={<AdminLayout />}>
+          <Route index element={<Dashboard />} />
+          <Route path="orders" element={<AdminOrders />} />
+          <Route path="reservations" element={<AdminReservations />} />
+          <Route path="menu" element={<AdminMenu />} />
+          <Route path="messages" element={<AdminMessages />} />
+        </Route>
         <Route path="*" element={<Placeholder title="404 - Page not found" />} />
       </Route>
     </Routes>

@@ -11,8 +11,8 @@ export default function Cart() {
   const [msg, setMsg] = useState('')
   const t = totals(items, promo)
 
-  const apply = () => {
-    setMsg(applyPromo(code) ? 'Promo applied' : 'Invalid promo code')
+  const apply = async () => {
+    setMsg((await applyPromo(code)) ? 'Promo applied' : 'Invalid promo code')
     setCode('')
   }
 
@@ -74,11 +74,11 @@ export default function Cart() {
           {msg && <p className="mb-2 text-xs text-muted">{msg}</p>}
           {promo && (
             <button onClick={removePromo} className="mb-2 text-xs text-gold underline">
-              Remove {promo}
+              Remove {promo.code}
             </button>
           )}
 
-          <OrderSummary t={t} promo={promo} />
+          <OrderSummary t={t} promo={promo?.code} />
           <Link to="/checkout" className={`mt-6 block text-center ${goldBtn}`}>
             Checkout
           </Link>
