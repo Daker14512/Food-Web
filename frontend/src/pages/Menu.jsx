@@ -1,20 +1,10 @@
-import { useEffect, useState } from 'react'
+import { useRef, useState } from 'react'
+import { CATEGORIES } from '../book/pages'
 import DishCard from '../components/DishCard'
 import MenuBook from '../components/MenuBook'
 import Reveal from '../components/Reveal'
 import { useMenu } from '../store/menuStore'
 
-const TOTAL = 4
-const spreadOf = { Starters: 1, Mains: 2, Desserts: 3, Drinks: 3 }
-const tabs = [
-  ['Cover', 0],
-  ['Starters', 1],
-  ['Mains', 2],
-  ['Desserts', 3],
-  ['Drinks', 3],
-]
-
-const CATS = ['Starters', 'Mains', 'Desserts', 'Drinks']
 const SORTS = {
   menu: ['Menu order', () => 0],
   low: ['Price: low to high', (a, b) => a.price - b.price],
@@ -32,7 +22,7 @@ function Grid({ dishes, q }) {
     <div className="mx-auto max-w-6xl">
       <div className="mb-8 flex flex-wrap items-center justify-between gap-4">
         <div className="flex flex-wrap gap-2">
-          {['All', ...CATS].map((c) => (
+          {['All', ...CATEGORIES].map((c) => (
             <button
               key={c}
               onClick={() => setCat(c)}
@@ -66,39 +56,18 @@ function Grid({ dishes, q }) {
 }
 
 export default function Menu() {
-  // Điện thoại: chữ trong quyển menu quá nhỏ nên mặc định xem dạng ảnh
+  // Điện thoại: quyển menu chỉ hiện từng trang một nên mặc định xem dạng ảnh cho dễ lướt
   const [view, setView] = useState(() => (window.innerWidth < 900 ? 'photos' : 'book'))
-  const [n, setN] = useState(0)
   const [q, setQ] = useState('')
-  const [hl, setHl] = useState(null)
+  const book = useRef(null)
   const { dishes, status, error } = useMenu()
 
   const results = q.trim() ? dishes.filter((d) => (d.name + d.desc).toLowerCase().includes(q.toLowerCase())).slice(0, 5) : []
 
   const jump = (d) => {
-    setN(spreadOf[d.category])
+    book.current?.jump(d)
     setQ('')
-    setTimeout(() => {
-      setHl(d.id)
-      setTimeout(() => setHl(null), 2400)
-    }, 800)
   }
-
-  // Lật trang bằng phím mũi tên
-  useEffect(() => {
-    const onKey = (e) => {
-      if (['INPUT', 'TEXTAREA'].includes(e.target.tagName)) return
-      if (e.key === 'ArrowRight') setN((x) => Math.min(TOTAL, x + 1))
-      if (e.key === 'ArrowLeft') setN((x) => Math.max(0, x - 1))
-    }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
-  }, [])
-
-  const btn = (active) =>
-    `rounded-full border px-5 py-2 text-sm transition ${
-      active ? 'border-gold bg-gold/10 text-gold' : 'border-line text-muted hover:border-gold hover:text-gold'
-    }`
 
   return (
     <section className="px-5 py-20">
@@ -128,7 +97,7 @@ export default function Menu() {
         <input
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          placeholder={view === 'book' ? 'Search a dish and jump to its page…' : 'Search dishes…'}
+          placeholder={view === 'book' ? 'Search a dish and turn to its page…' : 'Search dishes…'}
           className="w-full rounded-full border border-line bg-bg2 px-5 py-3 text-sm outline-none focus:border-gold"
         />
         {view === 'book' && q.trim() && (
@@ -157,25 +126,7 @@ export default function Menu() {
       {view === 'photos' ? (
         <Grid dishes={dishes} q={q} />
       ) : (
-        <>
-          <MenuBook n={n} onChange={setN} highlight={hl} />
-
-          {/* Điều hướng */}
-          <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <button className={btn(false)} onClick={() => setN((x) => Math.max(0, x - 1))}>
-              ⟵ Prev
-            </button>
-            {tabs.map(([label, k]) => (
-              <button key={label} className={btn(n === k)} onClick={() => setN(k)}>
-                {label}
-              </button>
-            ))}
-            <button className={btn(false)} onClick={() => setN((x) => Math.min(TOTAL, x + 1))}>
-              Next ⟶
-            </button>
-          </div>
-          <p className="mt-3 text-center text-xs text-muted">Click the cover or a page, use the arrows, or press ← → keys · Tap “+” to add to cart</p>
-        </>
+        <MenuBook ref={book} />
       )}
     </section>
   )
