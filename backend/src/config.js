@@ -13,6 +13,11 @@ export const config = {
   serviceRate: 0.05,
   // Địa chỉ public của web (link quay về sau khi thanh toán VNPay). Để trống thì lấy theo địa chỉ trình duyệt đang mở
   appUrl: (process.env.APP_URL || '').replace(/\/$/, ''),
+  // Chatbot: có ANTHROPIC_API_KEY thì câu hỏi tự do được Claude trả lời, không có vẫn chạy bằng bộ trả lời dựng sẵn
+  chat: {
+    apiKey: process.env.ANTHROPIC_API_KEY || '',
+    model: process.env.CHAT_MODEL || 'claude-opus-5-6',
+  },
   vnpay: {
     tmnCode: process.env.VNPAY_TMN_CODE || '',
     hashSecret: process.env.VNPAY_HASH_SECRET || '',

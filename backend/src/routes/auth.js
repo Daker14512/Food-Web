@@ -2,11 +2,13 @@ import { Router } from 'express'
 import bcrypt from 'bcryptjs'
 import { publicUser, signToken, requireAuth } from '../auth.js'
 import { User } from '../models.js'
-import { HttpError, EMAIL_RE, str } from '../util.js'
+import { HttpError, EMAIL_RE, rateLimit, str } from '../util.js'
 
 const r = Router()
+// Chống dò mật khẩu: 20 lần đăng nhập/đăng ký mỗi 10 phút cho một địa chỉ IP
+const limit = rateLimit({ max: 20, windowMs: 10 * 60000 })
 
-r.post('/register', async (req, res) => {
+r.post('/register', limit, async (req, res) => {
   const name = str(req.body?.name).slice(0, 80)
   const email = str(req.body?.email).toLowerCase()
   const password = typeof req.body?.password === 'string' ? req.body.password : ''
@@ -25,7 +27,7 @@ r.post('/register', async (req, res) => {
   }
 })
 
-r.post('/login', async (req, res) => {
+r.post('/login', limit, async (req, res) => {
   const email = str(req.body?.email).toLowerCase()
   const password = typeof req.body?.password === 'string' ? req.body.password : ''
   const u = await User.findOne({ email }).lean()

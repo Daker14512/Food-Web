@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { STEPS, useOrders } from '../store/orderStore'
+import DishPhoto from '../components/DishPhoto'
 import OrderSummary from '../components/OrderSummary'
+import { fm } from '../utils/money'
 import { errMsg } from '../api/client'
 import { watchOrder } from '../api/socket'
 import { payWithVnpay } from '../api/payments'
@@ -103,6 +105,15 @@ export default function OrderTracking() {
           ))}
         </ul>
 
+        <div className="border-t border-line py-4">
+          {order.items.map((i) => (
+            <p key={i.id} className="flex items-center gap-3 py-1.5 text-sm">
+              <DishPhoto dish={i} className="h-10 w-10 flex-none rounded-lg" />
+              <Link to={`/dish/${i.id}`} className="flex-1 hover:text-gold">{i.qty} × {i.name}</Link>
+              <span className="text-muted">{fm(i.price * i.qty)}</span>
+            </p>
+          ))}
+        </div>
         <div className="border-t border-line pt-4">
           <OrderSummary t={order.totals} promo={order.promo} />
         </div>

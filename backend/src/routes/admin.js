@@ -4,6 +4,7 @@ import { Message, Order, Reservation } from '../models.js'
 import { round2, todayVN } from '../util.js'
 import { adminMenu } from './menu.js'
 import { adminMessages } from './contact.js'
+import { adminUploads } from './uploads.js'
 
 const DAY = 86400000
 
@@ -20,6 +21,7 @@ const COUNTED = { $or: [{ 'customer.pay': 'cod' }, { 'payment.status': 'paid' }]
 const r = Router()
 r.use('/menu', adminMenu)
 r.use('/messages', adminMessages)
+r.use('/uploads', adminUploads)
 r.use(requireAdmin)
 
 // Số liệu cho dashboard. ?days=7|30|90 (mặc định 30)

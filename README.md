@@ -1,9 +1,11 @@
 # Aurelia — website nhà hàng
 
 React 19 + Vite + Tailwind (frontend) · Express 5 + **MongoDB (Mongoose)** + Socket.IO (backend).
+Cảnh 3D bằng **three.js**, ảnh món thật, **chatbot** tiếng Việt và tiếng Anh.
 
 Có sẵn: menu, giỏ hàng, mã giảm giá, đặt món (COD hoặc **VNPay**), theo dõi đơn realtime, đặt bàn (giới hạn chỗ mỗi khung giờ),
-form liên hệ, tài khoản khách, và trang **admin** (dashboard doanh thu, quản lý đơn, đặt bàn, menu, tin nhắn).
+form liên hệ, tài khoản khách, trang chi tiết và đánh giá món, xem và huỷ đặt bàn của mình,
+và trang **admin** (dashboard doanh thu, quản lý đơn, đặt bàn, menu kèm tải ảnh món, tin nhắn).
 
 Không có module native nào phải build (không cần node-gyp, Python hay Visual Studio).
 
@@ -71,14 +73,31 @@ Mã giảm giá: **AURELIA10** (giảm 10%). Admin vào **http://localhost:5173/
 - Khi đưa lên host thật: đặt `APP_URL=https://ten-mien-cua-ban` và khai báo IPN URL
   `https://ten-mien-cua-ban/api/payments/vnpay/ipn` trong trang quản trị VNPay.
 
-## 5. Chạy bản hoàn chỉnh (một cổng duy nhất)
+## 5. Three.js, ảnh và chatbot
+
+**Cảnh 3D** nằm trong `frontend/src/three/`: bàn xoay món ở trang chủ (`heroScene`), tường ảnh cong (`wallScene`),
+ảnh món nghiêng theo chuột ở trang chi tiết (`dishScene`). three.js chỉ tải khi cần. Máy không có WebGL hoặc bật
+"giảm chuyển động" thì web tự chuyển sang ảnh tĩnh.
+
+**Ảnh** là ảnh chụp thật từ Flickr (giấy phép CC BY 2.0), minh hoạ cho món chứ không phải ảnh món của nhà hàng.
+Giấy phép yêu cầu ghi tên tác giả, nên hãy giữ trang `/credits` khi còn dùng các ảnh này.
+Thay bằng ảnh của bạn: Admin → Menu → Edit → Upload photo (JPG, PNG, WebP, tối đa 5 MB). Ảnh tải lên lưu ở
+`backend/uploads/`; thư mục này không nằm trong git hay `db:export`, nhớ sao lưu riêng.
+
+**Chatbot** gợi ý món, lọc theo giá, thêm vào giỏ, đặt bàn, tra đơn, trả lời giờ mở cửa và địa chỉ.
+- Mặc định chạy bằng bộ trả lời dựng sẵn, miễn phí, không cần khoá.
+- Muốn bot trả lời cả câu hỏi tự do: điền `ANTHROPIC_API_KEY` trong `backend\.env` rồi khởi động lại
+  (lấy khoá tại https://platform.claude.com, tính phí theo lượt dùng). Đổi model bằng `CHAT_MODEL`.
+- Phần này mới được thử với máy chủ giả lập, chưa thử với khoá thật.
+
+## 6. Chạy bản hoàn chỉnh (một cổng duy nhất)
 
 ```bash
 npm run build      # build frontend ra frontend/dist
 npm start          # backend phục vụ cả web lẫn API ở http://localhost:5000
 ```
 
-## 6. Database
+## 7. Database
 
 | Lệnh | Việc làm |
 |---|---|
@@ -87,20 +106,20 @@ npm start          # backend phục vụ cả web lẫn API ở http://localhost
 | `npm run db:seed` | **Xoá sạch** rồi tạo dữ liệu demo mới (123 đơn trong 30 ngày, 30 lượt đặt bàn, 3 tin nhắn) |
 | `npm run db:reset` | **Xoá sạch**, chỉ giữ menu, mã giảm giá và tài khoản admin |
 
-Collections: `users`, `dishes`, `promos`, `orders`, `reservations`, `messages`.
+Collections: `users`, `dishes`, `promos`, `orders`, `reservations`, `messages`, `reviews`.
 File JSON ở dạng MongoDB Extended JSON nên cũng mở/nhập được bằng MongoDB Compass
 (Add Data → Import JSON) hoặc `mongoimport --jsonArray`.
 Nếu DB trống hoàn toàn, lần chạy server đầu tiên tự tạo menu, mã giảm giá và tài khoản admin.
 
-## 7. Kiểm tra
+## 8. Kiểm tra
 
 ```bash
-npm test     # 12 test API + realtime, cần MongoDB đang chạy (dùng DB riêng aurelia_test_*)
+npm test     # 21 test API, realtime và chatbot, cần MongoDB đang chạy (dùng DB riêng aurelia_test_*)
 ```
 
 Đổi máy chủ test bằng biến `MONGODB_TEST_URI` (mặc định `mongodb://127.0.0.1:27017`).
 
-## 8. Lỗi hay gặp
+## 9. Lỗi hay gặp
 
 - **"Không kết nối được MongoDB"**: MongoDB trên máy chưa chạy (Windows: mở Services → MongoDB Server → Start),
   hoặc với Atlas: sai mật khẩu, chưa thêm IP ở Network Access, hoặc mật khẩu có ký tự đặc biệt (`@`, `#`…) chưa mã hoá URL.

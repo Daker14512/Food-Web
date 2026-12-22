@@ -8,13 +8,15 @@ export const useCart = create(
     (set) => ({
       items: [],
       promo: null, // { code, rate }
-      add: (dish) =>
+      lastAdded: null, // { dish, qty, at } để hiện thông báo
+      add: (dish, qty = 1) =>
         set((s) => {
+          const lastAdded = { dish, qty, at: Date.now() }
           const found = s.items.find((i) => i.id === dish.id)
           if (found) {
-            return { items: s.items.map((i) => (i.id === dish.id ? { ...i, qty: i.qty + 1 } : i)) }
+            return { lastAdded, items: s.items.map((i) => (i.id === dish.id ? { ...i, qty: Math.min(50, i.qty + qty) } : i)) }
           }
-          return { items: [...s.items, { ...dish, qty: 1 }] }
+          return { lastAdded, items: [...s.items, { ...dish, qty }] }
         }),
       setQty: (id, qty) =>
         set((s) => ({
@@ -40,6 +42,7 @@ export const useCart = create(
     {
       name: 'aurelia-cart',
       version: 1,
+      partialize: (s) => ({ items: s.items, promo: s.promo }),
       // Bản cũ lưu promo dạng chuỗi
       migrate: (s) => ({ ...s, promo: null }),
     }

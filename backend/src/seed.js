@@ -1,6 +1,15 @@
 // Dữ liệu gốc của menu và mã giảm giá (giá tính bằng USD)
+// Ảnh nằm trong frontend/public/dishes (nguồn và giấy phép: trang /credits)
+const IMAGES = [
+  'oysters', 'salmon-salad', 'tempura', 'dumplings', 'wagyu', 'lobster',
+  'truffle-spaghetti', 'peking-duck', 'sashimi', 'lamb-curry', 'miso-cod', 'tiramisu',
+  'creme-brulee', 'lava-cake', 'panna-cotta', 'red-wine', 'cocktail', 'matcha',
+  'mocktail',
+]
+export const seedImage = (id) => (IMAGES[id] ? `/dishes/${IMAGES[id]}.webp` : '')
+
 const d = (id, category, emoji, name, desc, price, signature = false) =>
-  ({ _id: id, category, emoji, name, desc, price, signature, sort: id })
+  ({ _id: id, category, emoji, image: seedImage(id), name, desc, price, signature, sort: id })
 
 export const seedDishes = [
   d(0, 'Starters', '🦪', 'Baked Oysters Parmesan', 'Fresh oysters baked with garlic butter and parmesan', 18),

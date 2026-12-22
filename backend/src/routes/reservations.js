@@ -19,7 +19,7 @@ export const toRes = (x) => ({
   createdAt: new Date(x.createdAt).getTime(),
 })
 
-async function bookedGuests(date, time) {
+export async function bookedGuests(date, time) {
   const [row] = await Reservation.aggregate([
     { $match: { date, time, status: 'confirmed' } },
     { $group: { _id: null, n: { $sum: '$guests' } } },
@@ -41,8 +41,10 @@ r.get('/availability', async (req, res) => {
   res.json({ date, slots: TIMES.map((time) => ({ time, left: Math.max(SLOT_CAPACITY - (used.get(time) || 0), 0) })) })
 })
 
-r.post('/', optionalAuth, async (req, res) => {
-  const b = req.body || {}
+export const seatsLeft = async (date, time) => Math.max(SLOT_CAPACITY - (await bookedGuests(date, time)), 0)
+
+// Kiểm tra và tạo đặt bàn. Dùng chung cho form đặt bàn và chatbot
+export async function createReservation(b, userId = null) {
   const f = { name: str(b.name).slice(0, 80), phone: str(b.phone), date: str(b.date), time: str(b.time), guests: Number(b.guests) }
   const fields = {}
   if (!f.name) fields.name = 'Please enter your name'
@@ -52,14 +54,17 @@ r.post('/', optionalAuth, async (req, res) => {
   if (!Number.isInteger(f.guests) || f.guests < 1 || f.guests > 10) fields.guests = 'Guests must be 1 to 10'
   if (Object.keys(fields).length) throw new HttpError(400, 'Please check your details', fields)
 
-  const left = SLOT_CAPACITY - (await bookedGuests(f.date, f.time))
+  const left = await seatsLeft(f.date, f.time)
   if (f.guests > left) {
     throw new HttpError(409, 'This time is fully booked', {
       time: left > 0 ? `Only ${left} seats left at ${f.time}` : 'This time is fully booked, please pick another',
     })
   }
-  const x = await Reservation.create({ _id: shortId('RS'), user: req.user?.id ?? null, ...f })
-  res.status(201).json(toRes(x))
+  return toRes(await Reservation.create({ _id: shortId('RS'), user: userId, ...f }))
+}
+
+r.post('/', optionalAuth, async (req, res) => {
+  res.status(201).json(await createReservation(req.body || {}, req.user?.id ?? null))
 })
 
 // Đặt bàn của tôi. Admin thêm ?all=1 để xem tất cả
@@ -67,6 +72,17 @@ r.get('/', requireAuth, async (req, res) => {
   const q = req.user.role === 'admin' && req.query.all ? {} : { user: req.user.id }
   const rows = await Reservation.find(q).sort({ date: -1, time: 1 }).limit(500).lean()
   res.json(rows.map(toRes))
+})
+
+// Khách tự huỷ đặt bàn của mình (chỉ khi chưa qua ngày)
+r.post('/:ref/cancel', requireAuth, async (req, res) => {
+  const x = await Reservation.findOneAndUpdate(
+    { _id: String(req.params.ref), user: req.user.id, status: 'confirmed', date: { $gte: todayVN() } },
+    { status: 'cancelled' },
+    { returnDocument: 'after' }
+  ).lean()
+  if (!x) throw new HttpError(404, 'This reservation can no longer be cancelled')
+  res.json(toRes(x))
 })
 
 // Admin huỷ hoặc xác nhận lại một đặt bàn

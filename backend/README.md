@@ -17,7 +17,10 @@ Schema ở `src/models.js`. Có `../frontend/dist` (sau `npm run build`) thì se
 
 | Method | Path | Quyền | Ghi chú |
 |---|---|---|---|
-| GET | /api/menu, /api/menu/:id | công khai | chỉ món đang bán |
+| GET | /api/menu, /api/menu/:id | công khai | chỉ món đang bán, kèm `image`, `rating`, `reviews` |
+| GET | /api/menu/:id/reviews | công khai | đánh giá của khách |
+| POST | /api/menu/:id/reviews | đăng nhập | `{ rating: 1..5, comment }`, chỉ khách đã đặt món này; gửi lại thì sửa bài cũ |
+| POST | /api/chat | công khai | `{ message, state, history }` → `{ reply, dishes, links, quick, actions, state }`, 40 lượt / 5 phút |
 | GET | /api/promos/:code | công khai | `{ code, rate }` |
 | POST | /api/auth/register, /api/auth/login | công khai | trả `{ token, user }` (JWT 7 ngày) |
 | GET | /api/auth/me | đăng nhập | |
@@ -32,15 +35,22 @@ Schema ở `src/models.js`. Có `../frontend/dist` (sau `npm run build`) thì se
 | POST | /api/reservations | công khai | 409 khi khung giờ hết chỗ (`SLOT_CAPACITY`) |
 | GET | /api/reservations/availability?date= | công khai | số chỗ còn mỗi khung giờ |
 | GET | /api/reservations | đăng nhập | của tôi; admin thêm `?all=1` |
+| POST | /api/reservations/:ref/cancel | đăng nhập | khách tự huỷ đặt bàn của mình |
 | PATCH | /api/reservations/:ref/status | admin | `{ status: 'confirmed' \| 'cancelled' }` |
 | POST | /api/contact | công khai | `{ name, email, topic, message }` lưu vào collection messages |
 | GET | /api/admin/stats | admin | `?days=1..365`: tổng quan, doanh thu theo ngày, món bán chạy |
 | GET, POST | /api/admin/menu | admin | xem tất cả món / thêm món |
 | PATCH, DELETE | /api/admin/menu/:id | admin | sửa món / ẩn món (không xoá hẳn) |
+| POST | /api/admin/uploads | admin | gửi thẳng nội dung ảnh (JPG, PNG, WebP, tối đa 5 MB), trả `{ url }` |
 | GET | /api/admin/messages | admin | tin nhắn liên hệ |
 | PATCH, DELETE | /api/admin/messages/:id | admin | `{ read }` / xoá |
 
 Lỗi trả về `{ error, fields? }`. Trạng thái đơn tự tăng mỗi `ORDER_ADVANCE_MS` (demo, mặc định 15 giây; 0 để tắt).
+
+## Chatbot
+
+`src/chat/engine.js` xử lý theo luật (tìm món, giá, giỏ hàng, đặt bàn, tra đơn). Câu nào luật không hiểu và có
+`ANTHROPIC_API_KEY` thì chuyển sang Claude (`src/chat/claude.js`). Server không lưu hội thoại; trình duyệt gửi lại `state`.
 
 ## Realtime (Socket.IO)
 

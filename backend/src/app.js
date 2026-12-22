@@ -10,6 +10,8 @@ import promos from './routes/promos.js'
 import admin from './routes/admin.js'
 import contact from './routes/contact.js'
 import payments from './routes/payments.js'
+import chat from './routes/chat.js'
+import { UPLOAD_DIR } from './routes/uploads.js'
 
 // Bản build của frontend (npm run build). Có thì server phục vụ luôn web ở cùng cổng
 const DIST = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../frontend/dist')
@@ -28,6 +30,9 @@ export function createApp() {
   app.use('/api/admin', admin)
   app.use('/api/contact', contact)
   app.use('/api/payments', payments)
+  app.use('/api/chat', chat)
+  // Ảnh món admin tải lên (đặt dưới /api để đi qua Vite proxy)
+  app.use('/api/uploads', express.static(UPLOAD_DIR, { maxAge: '30d', index: false }))
 
   app.use('/api', (_req, res) => res.status(404).json({ error: 'Not found' }))
 

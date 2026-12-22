@@ -57,6 +57,15 @@ export default function Contact() {
               </div>
             </div>
           ))}
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=128+Nguyen+Hue+Street+District+1+Ho+Chi+Minh+City"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-block text-sm text-gold underline underline-offset-4"
+          >
+            Open in Google Maps
+          </a>
+          <img src="/photos/evening-hall.webp" alt="Tables set for the evening" loading="lazy" className="aspect-[3/2] w-full rounded-2xl object-cover" />
         </div>
 
         <form onSubmit={submit} className="space-y-4">

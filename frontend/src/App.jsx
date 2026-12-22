@@ -11,6 +11,8 @@ import OrderTracking from './pages/OrderTracking'
 import Reservation from './pages/Reservation'
 import Contact from './pages/Contact'
 import Login from './pages/Login'
+import Dish from './pages/Dish'
+import Credits from './pages/Credits'
 import AdminLayout from './pages/admin/AdminLayout'
 
 // Trang admin tải riêng để khách không phải tải recharts
@@ -26,6 +28,8 @@ export default function App() {
       <Route element={<MainLayout />}>
         <Route path="/" element={<Home />} />
         <Route path="/menu" element={<Menu />} />
+        <Route path="/dish/:id" element={<Dish />} />
+        <Route path="/credits" element={<Credits />} />
         <Route path="/cart" element={<Cart />} />
         <Route path="/checkout" element={<Checkout />} />
         <Route path="/orders" element={<Orders />} />
@@ -40,7 +44,7 @@ export default function App() {
           <Route path="menu" element={<AdminMenu />} />
           <Route path="messages" element={<AdminMessages />} />
         </Route>
-        <Route path="*" element={<Placeholder title="404 - Page not found" />} />
+        <Route path="*" element={<Placeholder title="Page not found" />} />
       </Route>
     </Routes>
   )

@@ -19,6 +19,8 @@ const dishSchema = new Schema(
     _id: { type: Number, required: true },
     category: { type: String, required: true, enum: ['Starters', 'Mains', 'Desserts', 'Drinks'] },
     emoji: { type: String, default: '' },
+    // Ảnh món: /dishes/ten.webp (có sẵn trong frontend/public) hoặc /api/uploads/... (admin tải lên)
+    image: { type: String, default: '' },
     name: { type: String, required: true, trim: true },
     desc: { type: String, default: '' },
     price: { type: Number, required: true, min: 0 },
@@ -106,10 +108,24 @@ const messageSchema = new Schema(
 )
 messageSchema.index({ createdAt: -1 })
 
+// Đánh giá món: mỗi khách một đánh giá cho mỗi món, gửi lại thì ghi đè
+const reviewSchema = new Schema(
+  {
+    dish: { type: Number, required: true },
+    user: { type: Schema.Types.ObjectId, ref: 'User', required: true },
+    name: { type: String, required: true },
+    rating: { type: Number, required: true, min: 1, max: 5 },
+    comment: { type: String, default: '' },
+  },
+  { timestamps: true }
+)
+reviewSchema.index({ dish: 1, user: 1 }, { unique: true })
+
 export const User = model('User', userSchema)
 export const Dish = model('Dish', dishSchema)
 export const Promo = model('Promo', promoSchema)
 export const Order = model('Order', orderSchema)
 export const Reservation = model('Reservation', reservationSchema)
 export const Message = model('Message', messageSchema)
-export const models = { User, Dish, Promo, Order, Reservation, Message }
+export const Review = model('Review', reviewSchema)
+export const models = { User, Dish, Promo, Order, Reservation, Message, Review }

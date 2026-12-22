@@ -3,8 +3,9 @@ import { Link, useNavigate } from 'react-router-dom'
 import { useCart } from '../store/cartStore'
 import { useOrders } from '../store/orderStore'
 import { useAuth } from '../store/authStore'
+import DishPhoto from '../components/DishPhoto'
 import OrderSummary from '../components/OrderSummary'
-import { totals } from '../utils/money'
+import { totals, fm } from '../utils/money'
 import { inputCls, goldBtn } from '../utils/ui'
 import { errMsg, errFields } from '../api/client'
 import { payWithVnpay } from '../api/payments'
@@ -103,8 +104,10 @@ export default function Checkout() {
         <aside className="h-fit rounded-2xl border border-line bg-card p-6">
           <h2 className="mb-4 font-serif text-xl text-gold">Your order</h2>
           {items.map((i) => (
-            <p key={i.id} className="flex justify-between py-1 text-sm">
-              <span>{i.qty} × {i.name}</span>
+            <p key={i.id} className="flex items-center gap-3 py-1.5 text-sm">
+              <DishPhoto dish={i} className="h-10 w-10 flex-none rounded-lg" />
+              <span className="flex-1">{i.qty} × {i.name}</span>
+              <span className="text-muted">{fm(i.price * i.qty)}</span>
             </p>
           ))}
           <div className="mt-3 border-t border-line pt-3">
